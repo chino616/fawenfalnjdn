@@ -1,0 +1,80 @@
+{
+  "root_contract": "directory containing data/",
+  "resources": [
+    {
+      "dataset_id": "CsI2021",
+      "resource_id": "package_input",
+      "role": "physical",
+      "canonical_path": "data/experiments/COHERENT_CsI/CsI2021/experiment.input.yaml",
+      "legacy_paths": [],
+      "sha256": "c30986c20fd4b8b446713626dca37b196b2b379066e012fb976d168092b66e9d",
+      "semantics": "canonical two-file package input",
+      "coordinate_contract": null
+    },
+    {
+      "dataset_id": "CsI2021",
+      "resource_id": "package_arrays",
+      "role": "physical",
+      "canonical_path": "data/experiments/COHERENT_CsI/CsI2021/experiment.resources.npz",
+      "legacy_paths": [],
+      "sha256": "25043e6f510f0ae643a532c53cec2c4b0dad1f2af7172247add5fdc99adc827a",
+      "semantics": "canonical two-file package input",
+      "coordinate_contract": null
+    },
+    {
+      "dataset_id": "CsI2017",
+      "resource_id": "package_input",
+      "role": "physical",
+      "canonical_path": "data/experiments/COHERENT_CsI/CsI2017/experiment.input.yaml",
+      "legacy_paths": [],
+      "sha256": "626dcd4bbb2e5603c41be6a9ae09d302368a9b1bc8fdfacc44dd7666367ecc7f",
+      "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+      "coordinate_contract": null
+    },
+    {
+      "dataset_id": "CsI2017",
+      "resource_id": "package_arrays",
+      "role": "physical",
+      "canonical_path": "data/experiments/COHERENT_CsI/CsI2017/experiment.resources.npz",
+      "legacy_paths": [],
+      "sha256": "0e8c86d5e3a3b4989778cfe80bb18efff0d739e68f0845a4a25bbd5c7b56a657",
+      "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+      "coordinate_contract": null
+    },
+    {
+      "dataset_id": "Ar2020",
+      "resource_id": "package_input",
+      "role": "physical",
+      "canonical_path": "data/experiments/COHERENT_Ar/Ar2020/experiment.input.yaml",
+      "legacy_paths": [],
+      "sha256": "c80bd3eb5e520e21988bf1dab7b967f21206d2c4252b7b08fce3af002710230f",
+      "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+      "coordinate_contract": null
+    },
+    {
+      "dataset_id": "Ar2020",
+      "resource_id": "package_arrays",
+      "role": "physical",
+      "canonical_path": "data/experiments/COHERENT_Ar/Ar2020/experiment.resources.npz",
+      "legacy_paths": [],
+      "sha256": "2c44f2f9040472cfaffea6166cd178a239762e08813076de4ef2dd0c51a99244",
+      "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+      "coordinate_contract": null
+    }
+  ],
+  "legacy_aliases": {
+    "data/datafiles/COHERENT_eff.txt": "data/experiments/COHERENT_CsI/CsI2017/detector/COHERENT_eff.txt",
+    "data/datafiles/COHERENT_data.txt": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_data.txt",
+    "data/datafiles/COHERENT_lower.txt": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_lower.txt",
+    "data/datafiles/COHERENT_upper.txt": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_upper.txt",
+    "data/datafiles/COHERENT_spectrum.txt": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_spectrum.txt",
+    "data/datafiles/CENNS10AnlAEfficiency.txt": "data/experiments/COHERENT_Ar/Ar2020/detector/CENNS10AnlAEfficiency.txt",
+    "data/experiments/CsI2017/experiment.yaml": "data/experiments/COHERENT_CsI/CsI2017/experiment.yaml",
+    "data/experiments/CsI2017/README.md": "data/experiments/COHERENT_CsI/CsI2017/README.md",
+    "data/experiments/CsI2017/statistics/provenance.yaml": "data/experiments/COHERENT_CsI/CsI2017/statistics/provenance.yaml",
+    "data/experiments/CsI2021/experiment.yaml": "data/experiments/COHERENT_CsI/CsI2021/experiment.yaml",
+    "data/experiments/CsI2021/README.md": "data/experiments/COHERENT_CsI/CsI2021/README.md",
+    "data/experiments/CsI2021/statistics/provenance.yaml": "data/experiments/COHERENT_CsI/CsI2021/statistics/provenance.yaml",
+    "data/experiments/Ar2020/statistics/provenance.yaml": "data/experiments/COHERENT_Ar/Ar2020/statistics/provenance.yaml"
+  }
+}

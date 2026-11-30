@@ -1,0 +1,77 @@
+{
+  "theme_version": "4.0",
+  "theme_sha256": "1c34d5e0590c90ba892092e7d008f8b08661ebb04822eec08c797713d49eccb5",
+  "inputs_sha256": {
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261118Gitup1-CONUS-7/Gitup01/data/responses/responses_all.json": "cef361cd91a1efa3fe2b509ba0dd478f8b8fc9c13511f6d8637aad6c9bcf3d74",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261118Gitup1-CONUS-7/Gitup01/workflows/cevns-pyeft/runs/COHERENT_CsI/CsI2021/time_resolved/P03_PHYSICS_CONTRACT.yaml": "fe1c014cf3183f539039bdbb210c4cfb862c5639f58bc39d24ded837aa01e443",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261118Gitup1-CONUS-7/重构/20261118_SM_results/inputs/csi2021_time_components.npz": "1c298b1d69e19927c39ab92399b65e6f7e6333bb880cdbbc06309710e8549d71",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/one_d_benchmark_20261113_run1/scans/CsI2021__sin2thetaW.npz": "cbb4faf508d7a4476ba9d6e59d653c63f282d2454ac4f08a1ec05b98b1897ab9",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/one_d_benchmark_20261113_run1/RESULTS.json": "6293a964666caf4da1432ea0b159114c4c11a94b1f73bd620297fac68ab101b0"
+  },
+  "code_sha256": {
+    "csi2021_results.py": "4177c8b2b6bdf6f7f8831426ce89c3425ea289662412e82b2b530ff3a2abe6cd",
+    "sm_results.py": "bea24a9eec69192038843125fe485f1d1433a12a38866e571831ecbca710cb55",
+    "plot_template.py": "504784819e939c5c891e8d8fbdf9a8a05e042378668046f710704a3572b1266a",
+    "theme_styles.py": "dc14a6eb083fb51dd2643d314228c4d4d46c9df2cae9aada1dd3b72128989c8b"
+  },
+  "cross_section": {
+    "energy_MeV": 29.792140909877446,
+    "sin2thetaW": 0.23857,
+    "recoil_endpoints_keV": {
+      "Cs133": 14.321643127749546,
+      "I": 14.99791556935528
+    }
+  },
+  "time_events": {
+    "scenario": "reference_window_+75ns",
+    "background_mode": "prior_posteff",
+    "signal_events": 351.50062973834633,
+    "prompt_numu_events": 50.431901915755844,
+    "BRN_events": 18.340058237963245,
+    "NIN_events": 5.565480669574777,
+    "original_source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/csi2021_response_mainline_20261117/channel_audit.npz"
+  },
+  "weak_angle_profile": {
+    "best_fit": 0.2270576582192239,
+    "chi2_min": 4.088977059048667,
+    "reference_point": 0.2387,
+    "intervals": {
+      "68percent": [
+        [
+          0.19804372168656834,
+          0.2582125409971899
+        ]
+      ],
+      "90percent": [
+        [
+          0.17981408291405301,
+          0.2802446230078091
+        ]
+      ],
+      "95percent": [
+        [
+          0.17100074500596144,
+          0.29167414817200565
+        ]
+      ]
+    },
+    "thresholds_1d": {
+      "68percent": 1.0,
+      "90percent": 2.71,
+      "95percent": 3.84
+    },
+    "method": "Gaussian nuisance-profile, weak angle universal across incoming flavors"
+  },
+  "artifacts_sha256": {
+    "CsI2021_Cross_Section.pdf": "e5dbd700e9319c343005886faefca31712891eb2b4a7eff6be433b6173a81505",
+    "CsI2021_Cross_Section.svg": "c926a128f153cfc95ec72f83a3d2b84f3ede5fc433a6621f66da06212339e4d5",
+    "CsI2021_Cross_Section.png": "b6742dc1608d98f61053e17adcc7342526444b4d0f1aa31265d796287cfe8615",
+    "CsI2021_Theoretical_Events.pdf": "6c3b9500145891e23bf7e993999c46832211b94d21357cb9257c597372df19d4",
+    "CsI2021_Theoretical_Events.svg": "ee8392f4edc18a2c9d7a75e4fa95c7b53ba451a3d145e3ce2fbe40d729966cca",
+    "CsI2021_Theoretical_Events.png": "96e452f72d489aaff7154baba6a7ce0bc2b920e1cf0c87a2331eefa8feee8398",
+    "CsI2021_Weak_Angle.pdf": "200a09107f2db94da2ebc9f8e9808f8c9797253e0a10f9a355ce28e1e780081a",
+    "CsI2021_Weak_Angle.svg": "599f316a557107413ee38aea3b70cd3c43e37cbb95cd7340520c0ef87e3ae407",
+    "CsI2021_Weak_Angle.png": "f9134e86d12664c84a86f371a25d2ada83a8504aa61dca9f649c55e73dfc4d8a",
+    "plot_data.npz": "626af6104db6ffd2cbf83ea25af256e2440c6a8c682d53fecd593ba3c53b7e95"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "UNRESOLVED_NATIVE_DIM8_PSD",
+  "analysis": "CONUS_plus",
+  "operator": [
+    8,
+    1,
+    "u"
+  ],
+  "coefficient_GeV_minus4": 0.0002211139539068557,
+  "isotope": "Ge72",
+  "energy_MeV": 10.0,
+  "recoil_keV": 2.9811779395109412,
+  "source_density_cm_minus2_s_minus1_MeV_minus1": 61577355300000.0,
+  "native_error": "min eigenvalue=-1.202678e-17, tolerance=1.202678e-27, scale=1.202678e-17",
+  "location": "upper source energy / two-body recoil endpoint in the coarse native Slow test",
+  "action": "retained as unresolved; no covariance, physical kernel, tolerance, bin or input modified; full22 dim8 values remain control-only",
+  "scientific_note": "no core correction or positivity projection inferred from this diagnostic alone"
+}

@@ -1,0 +1,639 @@
+{
+  "status": "PARTIAL_NATIVE_SLOW_VALIDATION",
+  "ground_Slow_checks": [
+    {
+      "analysis": "CsI2021_9PE",
+      "operator": [
+        5,
+        1,
+        ""
+      ],
+      "coefficient": 0.00015533747856330497,
+      "status": "PASS",
+      "native_Slow_total_events": 652.6933349397364,
+      "full22_total_events": 652.6933349397362,
+      "max_bin_difference_over_total": 1.3063581888588553e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CsI2021_9PE",
+      "operator": [
+        6,
+        2,
+        "u"
+      ],
+      "coefficient": 0.00392119839821788,
+      "status": "PASS",
+      "native_Slow_total_events": 654.6940565195066,
+      "full22_total_events": 654.6940565195064,
+      "max_bin_difference_over_total": 1.7364880067187342e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CsI2021_9PE",
+      "operator": [
+        7,
+        4,
+        "u"
+      ],
+      "coefficient": 0.00018839558438838645,
+      "status": "PASS",
+      "native_Slow_total_events": 652.6933349397366,
+      "full22_total_events": 652.6933349397364,
+      "max_bin_difference_over_total": 1.3063581888588548e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CsI2021_9PE",
+      "operator": [
+        8,
+        1,
+        "u"
+      ],
+      "coefficient": 6.748166103617647e-05,
+      "status": "PASS",
+      "native_Slow_total_events": 1020.0460288745422,
+      "full22_total_events": 1020.0460288745422,
+      "max_bin_difference_over_total": 2.7863163647392284e-17,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "Ar2020_average",
+      "operator": [
+        5,
+        1,
+        ""
+      ],
+      "coefficient": 9.51908121989617e-05,
+      "status": "PASS",
+      "native_Slow_total_events": 271.9075671955405,
+      "full22_total_events": 271.9075671955406,
+      "max_bin_difference_over_total": 1.5679064979808778e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "Ar2020_average",
+      "operator": [
+        6,
+        2,
+        "u"
+      ],
+      "coefficient": 1e-05,
+      "status": "PASS",
+      "native_Slow_total_events": 135.95378359777018,
+      "full22_total_events": 135.95378359777027,
+      "max_bin_difference_over_total": 2.6131774966347976e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "Ar2020_average",
+      "operator": [
+        7,
+        4,
+        "u"
+      ],
+      "coefficient": 0.00022061928644111017,
+      "status": "PASS",
+      "native_Slow_total_events": 271.9075671955405,
+      "full22_total_events": 271.9075671955406,
+      "max_bin_difference_over_total": 2.090541997307837e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "Ar2020_average",
+      "operator": [
+        8,
+        1,
+        "u"
+      ],
+      "coefficient": 6.645924417957024e-05,
+      "status": "PASS",
+      "native_Slow_total_events": 422.67660846777017,
+      "full22_total_events": 422.6766084677703,
+      "max_bin_difference_over_total": 6.72422103826245e-17,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CONUS_plus",
+      "operator": [
+        5,
+        1,
+        ""
+      ],
+      "coefficient": 2.195082973194298e-05,
+      "status": "PASS",
+      "native_Slow_total_events": 287.2492796768042,
+      "full22_total_events": 287.2492796768044,
+      "max_bin_difference_over_total": 9.894440627451678e-17,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CONUS_plus",
+      "operator": [
+        6,
+        2,
+        "u"
+      ],
+      "coefficient": 0.0029041813430552067,
+      "status": "PASS",
+      "native_Slow_total_events": 289.6507139386339,
+      "full22_total_events": 289.65071393863406,
+      "max_bin_difference_over_total": 9.81240786322574e-17,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CONUS_plus",
+      "operator": [
+        7,
+        4,
+        "u"
+      ],
+      "coefficient": 0.00012076114683678934,
+      "status": "PASS",
+      "native_Slow_total_events": 287.2492796768042,
+      "full22_total_events": 287.2492796768044,
+      "max_bin_difference_over_total": 1.2368050784314597e-16,
+      "grid": {
+        "n_er": 11,
+        "n_enu": 24,
+        "n_observed": 8
+      },
+      "scope": "identical coarse grid: arithmetic equivalence, not convergence acceptance"
+    },
+    {
+      "analysis": "CONUS_plus",
+      "operator": [
+        8,
+        1,
+        "u"
+      ],
+      "coefficient": 0.0002211139539068557,
+      "status": "NATIVE_AMPLITUDE_PSD_REJECTED",
+      "error": "Invalid final Flavor amplitude kernel: final Flavor amplitude kernel is not positive semidefinite: min eigenvalue=-1.202678e-17, tolerance=1.202678e-27, scale=1.202678e-17",
+      "scope": "unresolved pointwise amplitude validity; not bypassed, clipped or counted as a passing Slow check"
+    }
+  ],
+  "Xe_all_operator_native_checks": [
+    {
+      "isotope": "Xe129",
+      "operator": [
+        5,
+        1,
+        ""
+      ],
+      "relative_native_amplitude_difference": 3.115649615198169e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        6,
+        1,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 3.295593899699107e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        6,
+        1,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 2.657262027761886e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        6,
+        2,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 2.0926046301137342e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        6,
+        2,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.0673803356474856e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        1,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 0.0
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        1,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.3286317083652038e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        2,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 2.2112660349159998e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        2,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 3.6040452664255205e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        3,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 1.7026235083501546e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        3,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 5.470983503140061e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        4,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 6.783093363465211e-17
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        4,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 2.27208736845331e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        5,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 2.1886811902323207e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        5,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.119786521347951e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        6,
+        ""
+      ],
+      "relative_native_amplitude_difference": 6.508596120929722e-17
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        7,
+        7,
+        ""
+      ],
+      "relative_native_amplitude_difference": 1.5905530464881083e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        8,
+        1,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 1.5078693910799702e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        8,
+        1,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 0.0
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        8,
+        2,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 0.0
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        8,
+        2,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.7643683487225533e-16
+    },
+    {
+      "isotope": "Xe129",
+      "operator": [
+        8,
+        9,
+        ""
+      ],
+      "relative_native_amplitude_difference": 1.5188273587321327e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        5,
+        1,
+        ""
+      ],
+      "relative_native_amplitude_difference": 1.5595693018881118e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        6,
+        1,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 3.1800607049227803e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        6,
+        1,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 0.0
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        6,
+        2,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 1.4707223657507105e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        6,
+        2,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 3.033168953847579e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        1,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 3.180151941656844e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        1,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.2606434712055377e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        2,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 2.8562056828785687e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        2,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 3.0732057077593845e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        3,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 1.306546536545373e-15
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        3,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 3.616737037437506e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        4,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 6.49587923316265e-17
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        4,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 0.0
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        5,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 0.0
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        5,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.4172263778201906e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        6,
+        ""
+      ],
+      "relative_native_amplitude_difference": 6.224902088043103e-17
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        7,
+        7,
+        ""
+      ],
+      "relative_native_amplitude_difference": 1.5309380515326554e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        8,
+        1,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 1.432831090215784e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        8,
+        1,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.1359766403361045e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        8,
+        2,
+        "u"
+      ],
+      "relative_native_amplitude_difference": 3.460592615516473e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        8,
+        2,
+        "d"
+      ],
+      "relative_native_amplitude_difference": 1.2436368511208088e-16
+    },
+    {
+      "isotope": "Xe131",
+      "operator": [
+        8,
+        9,
+        ""
+      ],
+      "relative_native_amplitude_difference": 1.4304496157782904e-16
+    }
+  ],
+  "unresolved_native_PSD_points": [
+    {
+      "analysis": "CONUS_plus",
+      "operator": [
+        8,
+        1,
+        "u"
+      ],
+      "coefficient": 0.0002211139539068557,
+      "status": "NATIVE_AMPLITUDE_PSD_REJECTED",
+      "error": "Invalid final Flavor amplitude kernel: final Flavor amplitude kernel is not positive semidefinite: min eigenvalue=-1.202678e-17, tolerance=1.202678e-27, scale=1.202678e-17",
+      "scope": "unresolved pointwise amplitude validity; not bypassed, clipped or counted as a passing Slow check"
+    }
+  ],
+  "limits": "coarse-grid equivalence plus native cross-section algebra; convergence reported separately; no new official-likelihood claim"
+}

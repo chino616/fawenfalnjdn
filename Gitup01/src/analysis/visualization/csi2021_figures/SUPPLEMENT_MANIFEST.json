@@ -1,0 +1,101 @@
+{
+  "theme_version": "4.0",
+  "theme_sha256": "1c34d5e0590c90ba892092e7d008f8b08661ebb04822eec08c797713d49eccb5",
+  "inputs_sha256": {
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/two_d_benchmark_20261113_run1/RESULTS.json": "0817a7d646f0bf0438ee682ba98c52c15984998e68a61a2b1c452153290debe3",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/two_d_benchmark_20261113_run1/surfaces/CsI2021__NSI_ee__paper_window.npz": "2cadd7ad84ad65819f16c630bd6ec169429a55759ce4017a16b51fc62fa641ff",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/two_d_benchmark_20261113_run1/contours/CsI2021__NSI_ee__paper_window.csv": "0e83e171d8df18a033f064ba5b71b1b15cc99760e402f5c38643c1fc8920fe9b",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261118Gitup1-CONUS-7/Gitup01/workflows/cevns-pyeft/runs/COHERENT_CsI/CsI2021/time_resolved/P03_PHYSICS_CONTRACT.yaml": "fe1c014cf3183f539039bdbb210c4cfb862c5639f58bc39d24ded837aa01e443",
+    "F:/Work/2026-07-15 CEvNSpyEFT-Local/261118Gitup1-CONUS-7/Gitup01/data/responses/responses_all.json": "cef361cd91a1efa3fe2b509ba0dd478f8b8fc9c13511f6d8637aad6c9bcf3d74"
+  },
+  "code_sha256": {
+    "csi2021_supplement.py": "3c6abd6777626c57f4f294450ef3a5d2dc4eff6415ca081673a06a27cf27d3e0",
+    "sm_results.py": "bea24a9eec69192038843125fe485f1d1433a12a38866e571831ecbca710cb55",
+    "plot_template.py": "504784819e939c5c891e8d8fbdf9a8a05e042378668046f710704a3572b1266a",
+    "theme_styles.py": "dc14a6eb083fb51dd2643d314228c4d4d46c9df2cae9aada1dd3b72128989c8b"
+  },
+  "nsi_plane": {
+    "case": "CsI2021__NSI_ee",
+    "parameters": [
+      "epsilon_ee_uV",
+      "epsilon_ee_dV"
+    ],
+    "chi2_min": 3.6745023412469116,
+    "sm_point": [
+      0.0,
+      0.0
+    ],
+    "sm_delta_chi2": 0.562223951400505,
+    "thresholds_2d": {
+      "68percent": 2.3,
+      "90percent": 4.61,
+      "95percent": 5.99
+    },
+    "degenerate_minima": [
+      {
+        "point": [
+          7.549657100547951,
+          -6.7845313807617735
+        ],
+        "white_point": [
+          -0.28723544196692613,
+          -0.3863478542904848
+        ],
+        "chi2": 3.6745023412470785
+      },
+      {
+        "point": [
+          -7.91312026950017,
+          7.466261551980035
+        ],
+        "white_point": [
+          0.28723531314707995,
+          0.38634786804386917
+        ],
+        "chi2": 3.674502341247282
+      }
+    ],
+    "views": {
+      "paper_window": {
+        "grid_shape": [
+          601,
+          601
+        ],
+        "contour_paths": {
+          "68percent": 4,
+          "90percent": 2,
+          "95percent": 2
+        }
+      }
+    }
+  },
+  "mm_response": {
+    "target": "Cs133",
+    "incident_flavor": "mu",
+    "interaction": "SM",
+    "basis": [
+      "p",
+      "n"
+    ],
+    "energy_MeV": 29.792140909877446,
+    "sin2thetaW": 0.23857,
+    "recoil_endpoint_keV": 14.321643127749546,
+    "recoil_nodes": 241,
+    "max_abs_kernel_closure_GeV_minus2": 2.0679515313825692e-25,
+    "export_code_sha256": {
+      "csi2021_supplement.py": "d790c52bddb5a2dad1a93dbc55cc806b316f3ab19173e78b67363ab94143a8e6",
+      "sm_results.py": "bea24a9eec69192038843125fe485f1d1433a12a38866e571831ecbca710cb55",
+      "plot_template.py": "504784819e939c5c891e8d8fbdf9a8a05e042378668046f710704a3572b1266a",
+      "theme_styles.py": "dc14a6eb083fb51dd2643d314228c4d4d46c9df2cae9aada1dd3b72128989c8b"
+    }
+  },
+  "artifacts_sha256": {
+    "CsI2021_Chi2_2D.pdf": "e6cada22341ef2cfe62c881785734d52106c93c1eb7940d1da3e377399d18fc7",
+    "CsI2021_Chi2_2D.svg": "64bfbb2fb4320f945de200fe45b17c92870a983b1e537f9ebfb0be0b57773783",
+    "CsI2021_Chi2_2D.png": "6efdb86683e21fb4c1416952f33215d14cc2f5f15b549fff22a87274cdf0bccd",
+    "CsI2021_R_W_K_MM.pdf": "f58386ad1a3930f7d0c6b8057614f0d16a7dfedef549ab65986dc0fdbad944f5",
+    "CsI2021_R_W_K_MM.svg": "f227ccd223c326c1109f7e507cf147f6cc0e2f6d27267206f903344e67e04d09",
+    "CsI2021_R_W_K_MM.png": "7c93bfeabfbb982ef4943d390d0a0c1cda7931c6d62e0ca04f5162a455b0d6c8",
+    "supplement_data.npz": "b0e32a04ab9ae139ca141808e3f1fdf88d7cf01afc26e3483a29493c32cb92cb"
+  }
+}

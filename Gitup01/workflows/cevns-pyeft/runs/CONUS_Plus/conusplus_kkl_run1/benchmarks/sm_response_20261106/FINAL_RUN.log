@@ -1,0 +1,5 @@
+Input snapshot integrity passed
+All selected cases already exist. Use validate_results.py for verification.
+Checking independent response integrals, cross sections and normalization
+{"total_events": 149.4193998032586, "total_difference_vs_paper": -0.017578376134052665, "grid_checks": {"E_nu_at_fine_recoil": {"reference_case": "fine_641", "comparison_case": "fine", "max_absolute_difference_events": 0.015255152908423497, "max_relative_difference": 0.001508427025510831, "passed": true}, "recoil_at_fine_E_nu": {"reference_case": "fine_641", "comparison_case": "energy_641", "max_absolute_difference_events": 0.0010300245112233597, "max_relative_difference": 0.00011403849782639687, "passed": true}, "both_from_321_energy_grid": {"reference_case": "fine_641", "comparison_case": "energy_refined", "max_absolute_difference_events": 0.017046614217825606, "max_relative_difference": 0.0017805843952070236, "passed": true}}}
+Reports generated; P04/P05/P06/P07/P10 schema checks passed, snapshot integrity passed.

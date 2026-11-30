@@ -1,0 +1,132 @@
+test_deleting_a_linked_file_is_reported_without_modifying_readme (test_document_lifecycle.DocumentLifecycleTests.test_deleting_a_linked_file_is_reported_without_modifying_readme) ... ok
+test_directory_walk_prunes_archive_and_outputs_before_visiting (test_document_lifecycle.DocumentLifecycleTests.test_directory_walk_prunes_archive_and_outputs_before_visiting) ... ERROR
+test_explicit_files_override_docs_scope_and_deduplicate (test_document_lifecycle.DocumentLifecycleTests.test_explicit_files_override_docs_scope_and_deduplicate) ... ok
+test_explicit_outside_archive_and_missing_paths_are_rejected (test_document_lifecycle.DocumentLifecycleTests.test_explicit_outside_archive_and_missing_paths_are_rejected) ... ok
+test_rename_requires_corresponding_readme_link_update (test_document_lifecycle.DocumentLifecycleTests.test_rename_requires_corresponding_readme_link_update) ... ok
+test_accepted_probabilities_preserve_loss (test_phase_contracts.PhaseContractTests.test_accepted_probabilities_preserve_loss) ... ok
+test_accepted_result_requires_decision_and_acceptance_refs (test_phase_contracts.PhaseContractTests.test_accepted_result_requires_decision_and_acceptance_refs) ... ok
+test_artifact_hash_changes_and_path_escape_are_rejected (test_phase_contracts.PhaseContractTests.test_artifact_hash_changes_and_path_escape_are_rejected) ... ok
+test_background_subtracted_data_cannot_be_raw_poisson (test_phase_contracts.PhaseContractTests.test_background_subtracted_data_cannot_be_raw_poisson) ... ok
+test_candidate_cannot_self_approve (test_phase_contracts.PhaseContractTests.test_candidate_cannot_self_approve) ... ok
+test_channel_identity_is_unique (test_phase_contracts.PhaseContractTests.test_channel_identity_is_unique) ... ok
+test_declared_subspace_requires_basis_and_frozen_slow (test_phase_contracts.PhaseContractTests.test_declared_subspace_requires_basis_and_frozen_slow) ... ok
+test_density_and_probability_contracts_are_distinct (test_phase_contracts.PhaseContractTests.test_density_and_probability_contracts_are_distinct) ... ok
+test_draft_can_defer_details_but_pass_cannot (test_phase_contracts.PhaseContractTests.test_draft_can_defer_details_but_pass_cannot) ... ok
+test_duplicate_json_keys_and_report_blocks_fail (test_phase_contracts.PhaseContractTests.test_duplicate_json_keys_and_report_blocks_fail) ... ok
+test_duplicate_selection_is_rejected (test_phase_contracts.PhaseContractTests.test_duplicate_selection_is_rejected) ... ok
+test_fast_upstream_freeze_is_checked_by_content (test_phase_contracts.PhaseContractTests.test_fast_upstream_freeze_is_checked_by_content) ... ok
+test_interface_fast_rejects_energy_or_parameter_dependent_state (test_phase_contracts.PhaseContractTests.test_interface_fast_rejects_energy_or_parameter_dependent_state) ... ok
+test_legacy_contract_keeps_compatibility_without_upgrade (test_phase_contracts.PhaseContractTests.test_legacy_contract_keeps_compatibility_without_upgrade) ... ok
+test_machine_pass_requires_successful_traceable_checks (test_phase_contracts.PhaseContractTests.test_machine_pass_requires_successful_traceable_checks) ... ok
+test_missing_official_inputs_do_not_pass (test_phase_contracts.PhaseContractTests.test_missing_official_inputs_do_not_pass) ... ok
+test_not_requested_is_not_a_machine_pass (test_phase_contracts.PhaseContractTests.test_not_requested_is_not_a_machine_pass) ... ok
+test_optional_fast_does_not_block_slow_delivery (test_phase_contracts.PhaseContractTests.test_optional_fast_does_not_block_slow_delivery) ... ok
+test_poisson_does_not_require_unneeded_covariance (test_phase_contracts.PhaseContractTests.test_poisson_does_not_require_unneeded_covariance) ... ok
+test_required_fast_blocker_prevents_complete_claim (test_phase_contracts.PhaseContractTests.test_required_fast_blocker_prevents_complete_claim) ... ok
+test_schema_and_actual_draft_templates (test_phase_contracts.PhaseContractTests.test_schema_and_actual_draft_templates) ... ok
+test_unchanged_slow_report_cannot_hide_changed_result_file (test_phase_contracts.PhaseContractTests.test_unchanged_slow_report_cannot_hide_changed_result_file) ... ok
+test_unrequested_capability_cannot_be_reported_as_current_pass (test_phase_contracts.PhaseContractTests.test_unrequested_capability_cannot_be_reported_as_current_pass) ... ok
+test_version_four_approval_cannot_have_empty_contract (test_phase_contracts.PhaseContractTests.test_version_four_approval_cannot_have_empty_contract) ... ok
+test_missing_symbol_in_shared_phase_reference_is_detected (test_phase_contracts.PhaseReferenceAuditTests.test_missing_symbol_in_shared_phase_reference_is_detected) ... ok
+test_git_project_subdirectory_does_not_include_sibling_changes (test_readme_maintenance.ActualGitMaintenanceTests.test_git_project_subdirectory_does_not_include_sibling_changes) ... ok
+test_plain_folder_is_not_initialized_by_git_plan (test_readme_maintenance.ActualGitMaintenanceTests.test_plain_folder_is_not_initialized_by_git_plan) ... ok
+test_real_git_plan_merges_staged_unstaged_untracked_and_deleted_files (test_readme_maintenance.ActualGitMaintenanceTests.test_real_git_plan_merges_staged_unstaged_untracked_and_deleted_files) ... ok
+test_archive_boundary_move_keeps_the_current_directory_change (test_readme_maintenance.ReadmeMaintenanceTests.test_archive_boundary_move_keeps_the_current_directory_change) ... ok
+test_duplicate_hashes_do_not_invent_rename_identity (test_readme_maintenance.ReadmeMaintenanceTests.test_duplicate_hashes_do_not_invent_rename_identity) ... ok
+test_escaped_and_archived_sync_targets_are_rejected (test_readme_maintenance.ReadmeMaintenanceTests.test_escaped_and_archived_sync_targets_are_rejected) ... ok
+test_git_nul_records_preserve_rename_spaces_and_unicode (test_readme_maintenance.ReadmeMaintenanceTests.test_git_nul_records_preserve_rename_spaces_and_unicode) ... ok
+test_invalid_markers_prevent_all_target_writes (test_readme_maintenance.ReadmeMaintenanceTests.test_invalid_markers_prevent_all_target_writes) ... ok
+test_inventory_sync_preserves_manual_bytes_and_is_idempotent (test_readme_maintenance.ReadmeMaintenanceTests.test_inventory_sync_preserves_manual_bytes_and_is_idempotent) ... ok
+test_many_deletions_share_one_readme_task_and_one_document_scan (test_readme_maintenance.ReadmeMaintenanceTests.test_many_deletions_share_one_readme_task_and_one_document_scan) ... ok
+test_referring_guide_is_separate_from_readme_inventory_targets (test_readme_maintenance.ReadmeMaintenanceTests.test_referring_guide_is_separate_from_readme_inventory_targets) ... ok
+test_snapshot_detects_unique_move_deletion_and_addition (test_readme_maintenance.ReadmeMaintenanceTests.test_snapshot_detects_unique_move_deletion_and_addition) ... ok
+test_snapshot_excludes_archives_outputs_and_frozen_evidence (test_readme_maintenance.ReadmeMaintenanceTests.test_snapshot_excludes_archives_outputs_and_frozen_evidence) ... ok
+test_unmanaged_readme_does_not_pass_inventory_check (test_readme_maintenance.ReadmeMaintenanceTests.test_unmanaged_readme_does_not_pass_inventory_check) ... ok
+test_request_contract_accepts_primary_and_supporting_maintenance_route (test_readme_maintenance.RepositoryMaintenanceRoutingTests.test_request_contract_accepts_primary_and_supporting_maintenance_route) ... ok
+test_validator_detects_request_schema_drift_from_route_authority (test_readme_maintenance.RepositoryMaintenanceRoutingTests.test_validator_detects_request_schema_drift_from_route_authority) ... ok
+test_adding_and_removing_registered_skill_changes_table (test_skill_library.SkillLibraryTests.test_adding_and_removing_registered_skill_changes_table) ... ok
+test_changed_workflow_consumers_make_table_stale (test_skill_library.SkillLibraryTests.test_changed_workflow_consumers_make_table_stale) ... ok
+test_check_is_read_only_and_detects_stale_table (test_skill_library.SkillLibraryTests.test_check_is_read_only_and_detects_stale_table) ... ok
+test_duplicate_registry_keys_are_rejected (test_skill_library.SkillLibraryTests.test_duplicate_registry_keys_are_rejected) ... ok
+test_invalid_markers_fail_without_writing (test_skill_library.SkillLibraryTests.test_invalid_markers_fail_without_writing) ... ok
+test_invalid_workflow_metadata_is_rejected (test_skill_library.SkillLibraryTests.test_invalid_workflow_metadata_is_rejected) ... ok
+test_missing_skill_file_is_rejected (test_skill_library.SkillLibraryTests.test_missing_skill_file_is_rejected) ... ok
+test_missing_summary_and_duplicate_id_are_rejected (test_skill_library.SkillLibraryTests.test_missing_summary_and_duplicate_id_are_rejected) ... ok
+test_pack_validator_reports_stale_library (test_skill_library.SkillLibraryTests.test_pack_validator_reports_stale_library) ... ok
+test_path_escape_is_rejected_before_write (test_skill_library.SkillLibraryTests.test_path_escape_is_rejected_before_write) ... ok
+test_refresh_is_idempotent_without_extra_backups (test_skill_library.SkillLibraryTests.test_refresh_is_idempotent_without_extra_backups) ... ok
+test_refresh_preserves_manual_bytes_and_records_backup (test_skill_library.SkillLibraryTests.test_refresh_preserves_manual_bytes_and_records_backup) ... ok
+test_status_and_display_updates_are_detected_and_escaped (test_skill_library.SkillLibraryTests.test_status_and_display_updates_are_detected_and_escaped) ... ok
+test_unmigrated_workflow_reference_blocks_deletion (test_skill_library.SkillLibraryTests.test_unmigrated_workflow_reference_blocks_deletion) ... ok
+test_unregistered_skill_is_rejected (test_skill_library.SkillLibraryTests.test_unregistered_skill_is_rejected) ... ok
+test_alias_collision (test_workflow_structure.WorkflowStructureTests.test_alias_collision) ... ok
+test_broken_link_and_stale_path (test_workflow_structure.WorkflowStructureTests.test_broken_link_and_stale_path) ... ok
+test_complete_pack (test_workflow_structure.WorkflowStructureTests.test_complete_pack) ... FAIL
+test_cycles_and_missing_handoffs (test_workflow_structure.WorkflowStructureTests.test_cycles_and_missing_handoffs) ... ok
+test_duplicate_identity (test_workflow_structure.WorkflowStructureTests.test_duplicate_identity) ... ok
+test_duplicate_record_keys (test_workflow_structure.WorkflowStructureTests.test_duplicate_record_keys) ... ok
+test_machine_configuration_is_read_from_tools (test_workflow_structure.WorkflowStructureTests.test_machine_configuration_is_read_from_tools) ... ok
+test_master_recursive_dispatch (test_workflow_structure.WorkflowStructureTests.test_master_recursive_dispatch) ... ok
+test_missing_machine_configuration_does_not_use_old_docs_copy (test_workflow_structure.WorkflowStructureTests.test_missing_machine_configuration_does_not_use_old_docs_copy) ... ok
+test_name_only_onboarding (test_workflow_structure.WorkflowStructureTests.test_name_only_onboarding) ... ok
+test_path_escape (test_workflow_structure.WorkflowStructureTests.test_path_escape) ... ok
+test_phase_mapping (test_workflow_structure.WorkflowStructureTests.test_phase_mapping) ... ok
+test_protected_fingerprints (test_workflow_structure.WorkflowStructureTests.test_protected_fingerprints) ... FAIL
+test_unknown_route_target (test_workflow_structure.WorkflowStructureTests.test_unknown_route_target) ... ok
+test_unknown_workflow_skill (test_workflow_structure.WorkflowStructureTests.test_unknown_workflow_skill) ... ok
+test_unregistered_skill (test_workflow_structure.WorkflowStructureTests.test_unregistered_skill) ... ok
+
+======================================================================
+ERROR: test_directory_walk_prunes_archive_and_outputs_before_visiting (test_document_lifecycle.DocumentLifecycleTests.test_directory_walk_prunes_archive_and_outputs_before_visiting)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\Work\2026-07-15 CEvNSpyEFT-Local\261103Gitup1-CONUS-6\Gitup01\tests\workflows\test_document_lifecycle.py", line 81, in test_directory_walk_prunes_archive_and_outputs_before_visiting
+    report = validator.audit(root, scope='all')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Work\2026-07-15 CEvNSpyEFT-Local\261103Gitup1-CONUS-6\Gitup01\tools\validate_docs.py", line 77, in audit
+    documents = collect_documents(repo, scope=scope, files=files)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Work\2026-07-15 CEvNSpyEFT-Local\261103Gitup1-CONUS-6\Gitup01\tools\validate_docs.py", line 67, in collect_documents
+    for parent, directories, filenames in os.walk(root, followlinks=False):
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Work\2026-07-15 CEvNSpyEFT-Local\261103Gitup1-CONUS-6\Gitup01\tests\workflows\test_document_lifecycle.py", line 78, in tracked_walk
+    visited.append(Path(parent).relative_to(root).as_posix())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1030-493-0_26.1030.493.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'C:\\Users\\Ultimator\\AppData\\Local\\Temp\\tmphbif63bh' is not in the subpath of 'C:\\Users\\ULTIMA~1\\AppData\\Local\\Temp\\tmphbif63bh'
+
+======================================================================
+FAIL: test_complete_pack (test_workflow_structure.WorkflowStructureTests.test_complete_pack)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\Work\2026-07-15 CEvNSpyEFT-Local\261103Gitup1-CONUS-6\Gitup01\tests\workflows\test_workflow_structure.py", line 27, in test_complete_pack
+    self.assertEqual(errors, [])
+AssertionError: Lists differ: ['link: workflows/cevns-pyeft/runs/COHEREN[20030 chars].md'] != []
+
+First list contains 198 additional elements.
+First extra element 0:
+'link: workflows/cevns-pyeft/runs/COHERENT_CsI/CsI2021/00_EXECUTION_PLAN.md -> ../../../../../outputs/csi2021_package_execution_20261104/baseline.json'
+
+Diff is 21798 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_protected_fingerprints (test_workflow_structure.WorkflowStructureTests.test_protected_fingerprints)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "F:\Work\2026-07-15 CEvNSpyEFT-Local\261103Gitup1-CONUS-6\Gitup01\tests\workflows\test_workflow_structure.py", line 97, in test_protected_fingerprints
+    self.assertEqual(validator.protected_errors(REPO), [])
+AssertionError: Lists differ: ['protected: changed cevns_pyeft/experimen[10036 chars].md'] != []
+
+First list contains 139 additional elements.
+First extra element 0:
+'protected: changed cevns_pyeft/experiments/input_package.py'
+
+Diff is 10679 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 77 tests in 6.854s
+
+FAILED (failures=2, errors=1)
+Audited 7 Markdown documents, 1 unique Python symbol anchors in 1 source files, and 0 local links.
+Scope: source existence, AST declarations and local-link existence only.

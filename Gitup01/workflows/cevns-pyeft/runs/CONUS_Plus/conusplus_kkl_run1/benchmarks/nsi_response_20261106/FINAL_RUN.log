@@ -1,0 +1,15 @@
+Input snapshot integrity passed
+Prediction artifacts already exist. Check them with benchmark_nsi.py.
+Loaded fingerprint-checked existing interface kernel
+epsilon_ee_uV 1sigma [[-0.03665253464853722, 0.025717784318667312], [0.3482165041819061, 0.4103336297337995]]
+epsilon_ee_dV 1sigma [[-0.03387247225761691, 0.023756291338628808], [0.3219649687342028, 0.37948313133825645]]
+epsilon_emu_uV 1sigma [[-0.12264013370734027, 0.12264013370734028]]
+epsilon_emu_dV 1sigma [[-0.11337707909884343, 0.11337707909884343]]
+epsilon_etau_uV 1sigma [[-0.12264013370734027, 0.12264013370734028]]
+epsilon_etau_dV 1sigma [[-0.11337707909884343, 0.11337707909884343]]
+Computing two-parameter plane diag_ud
+Computing two-parameter plane fc_ud
+Computing two-parameter plane ring_mu
+Computing two-parameter plane ring_tau
+NSI numerical benchmarks and paper comparisons completed
+NSI figures, source-visible report and six phase schemas passed

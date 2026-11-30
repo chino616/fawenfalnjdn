@@ -1,0 +1,22 @@
+{
+  "theme_version": "4.0",
+  "theme_sha256": "1c34d5e0590c90ba892092e7d008f8b08661ebb04822eec08c797713d49eccb5",
+  "inputs_sha256": {
+    "MANIFEST.json": "aa398b07bb8a928d09e87ec61ab783b3d55612498c176e4657dea128eccbb28b",
+    "SUPPLEMENT_MANIFEST.json": "e0ce84e17948fe22adc8af11f72874866919e94193f0bd4d2c2d4710f4c4b6ff",
+    "plot_data.npz": "626af6104db6ffd2cbf83ea25af256e2440c6a8c682d53fecd593ba3c53b7e95",
+    "supplement_data.npz": "b0e32a04ab9ae139ca141808e3f1fdf88d7cf01afc26e3483a29493c32cb92cb"
+  },
+  "code_sha256": {
+    "csi2021_results.py": "410ac5b425f89208aab32d7deb477fbab2df7050c1eeb8a9bdb38474ce95b2a1",
+    "csi2021_supplement.py": "6d982453d56559de77f70efd996d5063281480a81c7673e3a0ca4d5f5be5a3c9",
+    "plot_template.py": "504784819e939c5c891e8d8fbdf9a8a05e042378668046f710704a3572b1266a",
+    "theme_styles.py": "dc14a6eb083fb51dd2643d314228c4d4d46c9df2cae9aada1dd3b72128989c8b"
+  },
+  "generator_sha256": "e47eb46930b82255844bb479b392d89f7481585a82171db385bd35a8a27bd817",
+  "artifacts_sha256": {
+    "CsI2021_Statistics_1D_2D.pdf": "99bc4d4f57875405fe01a47d0a153c940008b66748c839987cd1f78eae8ca9c2",
+    "CsI2021_Statistics_1D_2D.svg": "ed0145fc05901095df9c415d165429e5cbd5d61cf04580bcb45c329aca6c0b15",
+    "CsI2021_Statistics_1D_2D.png": "a5a75e7c92ce7f0067e99fe4f6f90bb29de208cec376998ea7c58596a1aed121"
+  }
+}

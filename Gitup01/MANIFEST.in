@@ -1,0 +1,25 @@
+include tools/package_build.py
+include tools/README.md
+recursive-include extensions/streamlit_app *.py *.md *.txt *.ps1
+recursive-include data/experiments experiment.input.yaml experiment.resources.npz experiment.physics.md
+prune data/experiments/*/*/compiler-backup-*
+recursive-include src/experiments *.json
+include data/resource_manifest.json
+include data/responses/responses_all.json
+include data/experiments/PandaX4T/PandaX4T_2024_US2/detector/pandax_qy_nominal.txt
+recursive-include data/benchmarks/solar_b8_singlebin_2601_19883 *.json *.txt
+include data/benchmarks/solar_b8_nsi_2601_19883/nsi.input.json
+include data/benchmarks/solar_b8_nsi_2601_19883/fitted_yields.json
+include data/benchmarks/solar_b8_nsi_2601_19883/solar_b16_agss09_profile.txt
+include data/benchmarks/solar_b8_nsi_2601_19883/solar_b16_gs98_profile.txt
+include data/experiments/CONUS_Plus/conusplus_kkl_run1/input_choices.json
+include data/experiments/CONUS_Plus/conusplus_kkl_run1/reactor_flux_default.csv
+include data/experiments/CONUS_Plus/conusplus_kkl_run1/kopeikin_low_energy_transcribed.csv
+include data/benchmarks/CONUS_Plus/conusplus_kkl_run1/nsi_response_20261106/statistics_input.csv
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/LOCAL_INPUTS.json
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/conusplus_paths.py
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/sm_response/calculate_sm.py
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/nsi_response/sm_model.py
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/nsi_response/nsi_model.py
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/nsi_response/benchmark_nsi.py
+include workflows/reproductions/CONUS_Plus/conusplus_kkl_run1/nsi_response/prepare_predictions.py

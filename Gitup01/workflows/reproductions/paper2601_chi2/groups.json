@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "id": "CONUS_plus",
+      "label": "CONUS+",
+      "color": "amber",
+      "members": ["CONUS_plus"]
+    },
+    {
+      "id": "COHERENT_CsI_Ar",
+      "label": "COHERENT (CsI & Ar)",
+      "color": "blue",
+      "members": ["CsI2021_9PE", "Ar2020_average"]
+    },
+    {
+      "id": "Solar_joint",
+      "label": "PandaX-4T & XENONnT",
+      "color": "green",
+      "members": ["PandaX_paired", "PandaX_US2", "XENONnT"]
+    }
+  ]
+}

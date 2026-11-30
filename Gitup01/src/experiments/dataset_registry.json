@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "core_api_version": 1,
+  "datasets": [
+    {
+      "dataset_id": "CsI2021",
+      "definition": "coherent.csi2021_definition",
+      "aliases": [
+        "csi2021"
+      ],
+      "status": "active",
+      "capabilities": [
+        "slow",
+        "fast",
+        "statistics"
+      ],
+      "resource_manifest": "data/resource_manifest.json",
+      "installed": true,
+      "package_version": "2.0.0",
+      "experiment_slug": "COHERENT_CsI",
+      "owned_files": [
+        {
+          "path": "src/experiments/coherent/csi2021_definition.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/slow_counts_csi2021.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/fast_kernel_csi2021.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/csi2021.py",
+          "role": "code"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2021/experiment.yaml",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2021/README.md",
+          "role": "documentation"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2021/statistics/provenance.yaml",
+          "role": "data"
+        },
+        {
+          "path": "src/experiments/coherent/csi2021_package.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/csi2021_package_contract.json",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2021/experiment.input.yaml",
+          "role": "data",
+          "sha256": "c30986c20fd4b8b446713626dca37b196b2b379066e012fb976d168092b66e9d",
+          "runtime_required": true
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2021/experiment.resources.npz",
+          "role": "data",
+          "sha256": "25043e6f510f0ae643a532c53cec2c4b0dad1f2af7172247add5fdc99adc827a",
+          "runtime_required": true
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2021/experiment.physics.md",
+          "role": "documentation",
+          "sha256": "5e90385bbb356dd4f2dd570fe9312b8b705a7b3292c22a43d7cd5556aa697cd4",
+          "runtime_required": false
+        }
+      ],
+      "shared_dependencies": [
+        "src/experiments/detectors/coherent.py",
+        "src/experiments/detectors/csi2021.py",
+        "src/experiments/detectors/legacy_parameters.py",
+        "src/experiments/coherent/execution.py",
+        "src/experiments/coherent/sns.py",
+        "src/experiments/component_bindings.json",
+        "src/experiments/generic_input.py",
+        "src/experiments/generic_input.schema.json",
+        "src/experiments/input_package.py",
+        "src/experiments/input_package.schema.json",
+        "src/experiments/model_bindings.json",
+        "src/experiments/model_registry.py",
+        "src/experiments/package_compatibility.py",
+        "src/experiments/package_components.py",
+        "src/experiments/package_loader.py",
+        "src/experiments/package_profiles.py",
+        "src/analysis/kernels/builder.py",
+        "src/analysis/kernels/compiler.py",
+        "src/analysis/kernels/reconstruction.py",
+        "src/analysis/kernels/storage.py",
+        "src/physics/nuclear/response.py",
+        "src/physics/rates/counts.py",
+        "src/physics/rates/differential.py",
+        "src/physics/rates/folding.py",
+        "src/physics/rates/legacy_observables.py",
+        "src/physics/rates/recoil.py",
+        "src/physics/sources/legacy_parameters.py",
+        "src/physics/sources/sns.py",
+        "src/analysis/statistics/profiling.py",
+        "src/physics/targets/materials.py",
+        "src/physics/theory/li2026/amplitude.py",
+        "src/physics/theory/li2026/operators.py",
+        "src/physics/theory/li2026/responses.py",
+        "data/responses/responses_all.json"
+      ],
+      "requires_datasets": [],
+      "validation_tests": [
+        "tests/test_experiment_modularization.py"
+      ],
+      "resource_entries": [
+        {
+          "dataset_id": "CsI2021",
+          "resource_id": "package_input",
+          "role": "physical",
+          "canonical_path": "data/experiments/COHERENT_CsI/CsI2021/experiment.input.yaml",
+          "legacy_paths": [],
+          "sha256": "c30986c20fd4b8b446713626dca37b196b2b379066e012fb976d168092b66e9d",
+          "semantics": "canonical two-file package input",
+          "coordinate_contract": null
+        },
+        {
+          "dataset_id": "CsI2021",
+          "resource_id": "package_arrays",
+          "role": "physical",
+          "canonical_path": "data/experiments/COHERENT_CsI/CsI2021/experiment.resources.npz",
+          "legacy_paths": [],
+          "sha256": "25043e6f510f0ae643a532c53cec2c4b0dad1f2af7172247add5fdc99adc827a",
+          "semantics": "canonical two-file package input",
+          "coordinate_contract": null
+        }
+      ]
+    },
+    {
+      "dataset_id": "CsI2017",
+      "definition": "coherent.csi2017_definition",
+      "aliases": [
+        "csi2017"
+      ],
+      "status": "active",
+      "capabilities": [
+        "slow",
+        "fast",
+        "statistics"
+      ],
+      "resource_manifest": "data/resource_manifest.json",
+      "installed": true,
+      "package_version": "2.0.0",
+      "experiment_slug": "COHERENT_CsI",
+      "owned_files": [
+        {
+          "path": "src/experiments/coherent/csi2017_definition.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/slow_counts_csi2017.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/fast_kernel_csi2017.py",
+          "role": "code"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/detector/COHERENT_eff.txt",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/experiment.yaml",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/README.md",
+          "role": "documentation"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_data.txt",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_lower.txt",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_spectrum.txt",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/statistics/COHERENT_upper.txt",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/statistics/observation_schema.json",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/statistics/provenance.yaml",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/experiment.input.yaml",
+          "role": "data",
+          "sha256": "626dcd4bbb2e5603c41be6a9ae09d302368a9b1bc8fdfacc44dd7666367ecc7f",
+          "runtime_required": true
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/experiment.resources.npz",
+          "role": "data",
+          "sha256": "0e8c86d5e3a3b4989778cfe80bb18efff0d739e68f0845a4a25bbd5c7b56a657",
+          "runtime_required": true
+        },
+        {
+          "path": "data/experiments/COHERENT_CsI/CsI2017/experiment.physics.md",
+          "role": "documentation",
+          "sha256": "3209bbfc84a3b407b3f6b7ae7e1d5a82186e6ab638fe12407ed4b6cca96f95b2",
+          "runtime_required": false
+        }
+      ],
+      "shared_dependencies": [
+        "src/experiments/detectors/coherent.py",
+        "src/experiments/detectors/legacy_parameters.py",
+        "src/experiments/coherent/execution.py",
+        "src/experiments/coherent/sns.py",
+        "src/experiments/component_bindings.json",
+        "src/experiments/generic_input.py",
+        "src/experiments/generic_input.schema.json",
+        "src/experiments/input_package.py",
+        "src/experiments/input_package.schema.json",
+        "src/experiments/model_bindings.json",
+        "src/experiments/model_registry.py",
+        "src/experiments/package_compatibility.py",
+        "src/experiments/package_components.py",
+        "src/experiments/package_loader.py",
+        "src/experiments/package_profiles.py",
+        "src/analysis/kernels/builder.py",
+        "src/analysis/kernels/reconstruction.py",
+        "src/analysis/kernels/storage.py",
+        "src/physics/nuclear/response.py",
+        "src/physics/rates/counts.py",
+        "src/physics/rates/differential.py",
+        "src/physics/rates/folding.py",
+        "src/physics/rates/legacy_observables.py",
+        "src/physics/rates/recoil.py",
+        "src/physics/sources/legacy_parameters.py",
+        "src/analysis/statistics/profiling.py",
+        "src/physics/targets/materials.py",
+        "src/physics/theory/li2026/amplitude.py",
+        "src/physics/theory/li2026/operators.py",
+        "src/physics/theory/li2026/responses.py",
+        "data/responses/responses_all.json"
+      ],
+      "requires_datasets": [],
+      "validation_tests": [
+        "tests/test_experiment_modularization.py",
+        "tests/test_project_package_migration.py"
+      ],
+      "resource_entries": [
+        {
+          "dataset_id": "CsI2017",
+          "resource_id": "package_input",
+          "role": "physical",
+          "canonical_path": "data/experiments/COHERENT_CsI/CsI2017/experiment.input.yaml",
+          "legacy_paths": [],
+          "sha256": "626dcd4bbb2e5603c41be6a9ae09d302368a9b1bc8fdfacc44dd7666367ecc7f",
+          "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+          "coordinate_contract": null
+        },
+        {
+          "dataset_id": "CsI2017",
+          "resource_id": "package_arrays",
+          "role": "physical",
+          "canonical_path": "data/experiments/COHERENT_CsI/CsI2017/experiment.resources.npz",
+          "legacy_paths": [],
+          "sha256": "0e8c86d5e3a3b4989778cfe80bb18efff0d739e68f0845a4a25bbd5c7b56a657",
+          "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+          "coordinate_contract": null
+        }
+      ]
+    },
+    {
+      "dataset_id": "Ar2020",
+      "definition": "coherent.ar2020_definition",
+      "aliases": [
+        "ar2020"
+      ],
+      "status": "active",
+      "capabilities": [
+        "slow",
+        "fast",
+        "statistics"
+      ],
+      "resource_manifest": "data/resource_manifest.json",
+      "installed": true,
+      "package_version": "2.0.0",
+      "experiment_slug": "COHERENT_Ar",
+      "owned_files": [
+        {
+          "path": "src/experiments/coherent/ar2020_definition.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/slow_counts_ar2020.py",
+          "role": "code"
+        },
+        {
+          "path": "src/experiments/coherent/fast_kernel_ar2020.py",
+          "role": "code"
+        },
+        {
+          "path": "data/experiments/COHERENT_Ar/Ar2020/detector/CENNS10AnlAEfficiency.txt",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_Ar/Ar2020/statistics/provenance.yaml",
+          "role": "data"
+        },
+        {
+          "path": "data/experiments/COHERENT_Ar/Ar2020/experiment.input.yaml",
+          "role": "data",
+          "sha256": "c80bd3eb5e520e21988bf1dab7b967f21206d2c4252b7b08fce3af002710230f",
+          "runtime_required": true
+        },
+        {
+          "path": "data/experiments/COHERENT_Ar/Ar2020/experiment.resources.npz",
+          "role": "data",
+          "sha256": "2c44f2f9040472cfaffea6166cd178a239762e08813076de4ef2dd0c51a99244",
+          "runtime_required": true
+        },
+        {
+          "path": "data/experiments/COHERENT_Ar/Ar2020/experiment.physics.md",
+          "role": "documentation",
+          "sha256": "fbaaf26ed7d7530d10f9796f1d5b4933b0d4f848a7e27221b7f502a5fd483539",
+          "runtime_required": false
+        },
+        {
+          "path": "data/experiments/COHERENT_Ar/Ar2020/README.md",
+          "role": "documentation"
+        }
+      ],
+      "shared_dependencies": [
+        "src/experiments/detectors/coherent.py",
+        "src/experiments/detectors/legacy_parameters.py",
+        "src/experiments/coherent/execution.py",
+        "src/experiments/coherent/sns.py",
+        "src/experiments/component_bindings.json",
+        "src/experiments/generic_input.py",
+        "src/experiments/generic_input.schema.json",
+        "src/experiments/input_package.py",
+        "src/experiments/input_package.schema.json",
+        "src/experiments/model_bindings.json",
+        "src/experiments/model_registry.py",
+        "src/experiments/package_compatibility.py",
+        "src/experiments/package_components.py",
+        "src/experiments/package_loader.py",
+        "src/experiments/package_profiles.py",
+        "src/analysis/kernels/builder.py",
+        "src/analysis/kernels/reconstruction.py",
+        "src/analysis/kernels/storage.py",
+        "src/physics/nuclear/response.py",
+        "src/physics/rates/counts.py",
+        "src/physics/rates/differential.py",
+        "src/physics/rates/folding.py",
+        "src/physics/rates/legacy_observables.py",
+        "src/physics/rates/recoil.py",
+        "src/physics/sources/legacy_parameters.py",
+        "src/analysis/statistics/profiling.py",
+        "src/physics/targets/materials.py",
+        "src/physics/theory/li2026/amplitude.py",
+        "src/physics/theory/li2026/operators.py",
+        "src/physics/theory/li2026/responses.py",
+        "data/responses/responses_all.json"
+      ],
+      "requires_datasets": [],
+      "validation_tests": [
+        "tests/test_experiment_modularization.py",
+        "tests/test_project_package_migration.py"
+      ],
+      "resource_entries": [
+        {
+          "dataset_id": "Ar2020",
+          "resource_id": "package_input",
+          "role": "physical",
+          "canonical_path": "data/experiments/COHERENT_Ar/Ar2020/experiment.input.yaml",
+          "legacy_paths": [],
+          "sha256": "c80bd3eb5e520e21988bf1dab7b967f21206d2c4252b7b08fce3af002710230f",
+          "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+          "coordinate_contract": null
+        },
+        {
+          "dataset_id": "Ar2020",
+          "resource_id": "package_arrays",
+          "role": "physical",
+          "canonical_path": "data/experiments/COHERENT_Ar/Ar2020/experiment.resources.npz",
+          "legacy_paths": [],
+          "sha256": "2c44f2f9040472cfaffea6166cd178a239762e08813076de4ef2dd0c51a99244",
+          "semantics": "canonical YAML/NPZ; includes separately fingerprinted statistics",
+          "coordinate_contract": null
+        }
+      ]
+    }
+  ]
+}

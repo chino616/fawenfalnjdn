@@ -1,0 +1,10 @@
+{
+  "solar_singlebin_signal_events": {
+    "PandaX_paired": 2.487829836490979,
+    "PandaX_US2": 47.043419725676586,
+    "XENONnT": 11.85736268722132
+  },
+  "verified_existing_pngs_byte_identical": 5,
+  "verified_current_exports": 18,
+  "rendered_solar_singlebin_pdf": true
+}

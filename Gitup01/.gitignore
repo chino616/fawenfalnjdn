@@ -1,0 +1,80 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.pytest-tmp/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated Python packaging files
+/build/
+/dist/
+*.egg-info/
+*.whl
+
+# Formal input packages only; keep every other data file under parent policy.
+!/data/experiments/
+!/data/experiments/COHERENT_CsI/
+!/data/experiments/COHERENT_CsI/CsI2021/
+!/data/experiments/COHERENT_CsI/CsI2021/experiment.input.yaml
+!/data/experiments/COHERENT_CsI/CsI2021/experiment.resources.npz
+!/data/experiments/COHERENT_CsI/CsI2021/experiment.physics.md
+!/data/experiments/COHERENT_CsI/CsI2017/
+!/data/experiments/COHERENT_CsI/CsI2017/experiment.input.yaml
+!/data/experiments/COHERENT_CsI/CsI2017/experiment.resources.npz
+!/data/experiments/COHERENT_CsI/CsI2017/experiment.physics.md
+!/data/experiments/COHERENT_Ar/
+!/data/experiments/COHERENT_Ar/Ar2020/
+!/data/experiments/COHERENT_Ar/Ar2020/experiment.input.yaml
+!/data/experiments/COHERENT_Ar/Ar2020/experiment.resources.npz
+!/data/experiments/COHERENT_Ar/Ar2020/experiment.physics.md
+!/data/experiments/COHERENT_Ar/Ar2020/README.md
+
+# Temporary wheel build and isolated installation
+/outputs/release/build-temp/
+/outputs/release/final-validation/
+
+# Optional external propagation installations
+/.externals/
+/.venvs/
+/outputs/external/solar_rho_snudd/**/rho_cache/
+
+# Local-only user reference reproduction; no upstream/private data distribution.
+/data/benchmarks/solar_b8_reference_2601_19883/
+/outputs/solar_b8_reference/
+
+# GitHub upload policy: see GITHUB_UPLOAD.md.
+# Local restructuring and publication workspaces must never be project payload.
+/重构/
+/.github-publish/
+
+# Reproducible caches and local dependency installations.
+pip_cache/
+.cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+
+# Local recovery copies and generated run outputs (keep the originals on disk).
+backup/
+compiler-backup-*/
+/outputs/
+
+# Local environment settings and private keys; example templates remain shareable.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+/.aws/
+/.ssh/
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_ed25519

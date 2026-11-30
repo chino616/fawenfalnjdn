@@ -1,0 +1,99 @@
+{
+  "schema": "paper2601_figures_forward/1",
+  "producer_checkout": "261103Gitup1-CONUS-6/Gitup01",
+  "scope": "adopted pre-fit numerical input snapshot; local benchmark",
+  "files": {
+    "CONUS_plus_baseline.npz": {
+      "sha256": "6f176c0bd55f628d555fbf69c19d9f44140bd782e1fb221d0860fd60e8cbbfdf",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/CONUS_plus_baseline.npz"
+    },
+    "CONUS_plus_refined.npz": {
+      "sha256": "56c90e6c89319518269d205723a36379ef0209e32654e74bac9e8599b6303857",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/CONUS_plus_refined.npz"
+    },
+    "CsI2021_9PE_baseline.npz": {
+      "sha256": "1de739fb536db5b00accd373fe4c358fc403f8626d1d90ef03e6492f9fdb1a46",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/CsI2021_9PE_baseline.npz"
+    },
+    "CsI2021_9PE_refined.npz": {
+      "sha256": "5a19dcb044561c5d351af8cef785c0ee457f7184112165bd89a39b631786da38",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/CsI2021_9PE_refined.npz"
+    },
+    "Ar2020_average_baseline.npz": {
+      "sha256": "9ce9de1a95b99f6bb7194ad321b764ca806a3eceb45815f2f3845132897ad6db",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/Ar2020_average_baseline.npz"
+    },
+    "Ar2020_average_refined.npz": {
+      "sha256": "fd28d6b66d93388170a4bfb7f91d2256097e479cd7fedde5f9539d4de92ce60b",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/Ar2020_average_refined.npz"
+    },
+    "Solar_baseline.npz": {
+      "sha256": "1ce823fadb5d3e7f0beac43cdeb9fd7fdb517d2c765480a03fb74f777fe2c897",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/Solar_baseline.npz"
+    },
+    "Solar_refined.npz": {
+      "sha256": "524ef632cf14a98117503213deaf03a1f6353453c365553dfca8f6d8b072c657",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/Solar_refined.npz"
+    },
+    "kernels/PandaX_paired.npz": {
+      "sha256": "466c3d562fd6bde8c5e4c462e0f13f4095ec19b244970066bc0535e6f7300c42",
+      "original": "outputs/external/solar_rho_snudd/20261112_fig4_run2/kernels/PandaX_paired.npz"
+    },
+    "kernels/PandaX_US2.npz": {
+      "sha256": "f70102905850efd9c51e67d2565bf8441d7bc7ab1b8528bca04d4016a7f9c1a1",
+      "original": "outputs/external/solar_rho_snudd/20261112_fig4_run2/kernels/PandaX_US2.npz"
+    },
+    "kernels/XENONnT.npz": {
+      "sha256": "adbb4f13e183cfae2e40f7ac4b68bd355f7060e482992d964d6fac99cdc10680",
+      "original": "outputs/external/solar_rho_snudd/20261112_fig4_run2/kernels/XENONnT.npz"
+    },
+    "propagation_source/source.npz": {
+      "sha256": "8f4fde1f317943bb09aaeb394d58f5cca21348b633a2633ac9cca4f2384e659a",
+      "original": "outputs/external/solar_rho_snudd/20261112_fig4_run2/propagation_source/source.npz"
+    },
+    "propagation_source/manifest.json": {
+      "sha256": "50661a8d719397ddb3686116287cc057c04c733c5ffe478dbd9fc6c0d516ecb9",
+      "original": "outputs/external/solar_rho_snudd/20261112_fig4_run2/propagation_source/manifest.json"
+    },
+    "SNUDD_PRODUCER_CARD.json": {
+      "sha256": "942ae3f85b40b07b87ad271d1a0b943440a89d6d1f294c850ef4a720652861b9",
+      "original": "extensions/solar_rho_snudd/snudd.input.json"
+    },
+    "FULL22_INPUTS.json": {
+      "sha256": "6eca960d2d242038c8eb35cd3b31b8b3256b27d71046fe098836bbe9c889c73a",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/INPUTS_AND_IDENTITIES.json"
+    },
+    "FULL22_NATIVE_VALIDATION.json": {
+      "sha256": "9a41768cd75ab2f63c823ace45205d3ba1b222032770bd9a9ef9782a1d68d791",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/NATIVE_SLOW_VALIDATION.json"
+    },
+    "DIM8_PSD.json": {
+      "sha256": "8fad9d46b5970736eafe88c7a1fed819d1d0f9c2d721f5040ee0b897763aa65a",
+      "original": "outputs/cutoff_scales/20261114_full22_forward_run1/NATIVE_PSD_POINT_DETAILS.json"
+    },
+    "OBSERVATIONS.json": {
+      "sha256": "464a7e147a320986ef067fd4fc9876b0f8e32a2ac730fc81c8604c8294a083b7",
+      "original": {
+        "outputs/paper2601_chi2_corrected_20261111/SUMMARY.json": "2fe448cd8bfa4bb32098f26fe89af5b0f91df7ebce930c789b739757184bcff6",
+        "outputs/external/solar_rho_snudd/20261112_fig4_run2/NSI_RESULTS.json": "253df0f048de8148dc0a9eeba46376a21d4190fcdf5fcd03e4953d69e323308b"
+      }
+    }
+  },
+  "current_resources_sha256": {
+    "data/responses/responses_all.json": "cef361cd91a1efa3fe2b509ba0dd478f8b8fc9c13511f6d8637aad6c9bcf3d74",
+    "data/experiments/CONUS_Plus/conusplus_kkl_run1/reactor_flux_default.csv": "4fd6a38323d72df354a986c89d800014ca84f629cd2996e9a3255889f6204686",
+    "data/experiments/COHERENT_Ar/Ar2020/detector/CENNS10AnlAEfficiency.txt": "f74f92bfdd116bcb2e14f31e3e98a24fb6a7e68458c4f647ca72357c78e55dd3",
+    "data/benchmarks/solar_b8_singlebin_2601_19883/b8_source.txt": "f4d7a67d7e4ee14149700fc4d668774f9c14a527fb4f95963cf14536b3c9acef",
+    "data/benchmarks/solar_b8_singlebin_2601_19883/xe_isotopes.txt": "2f38c2047b165fa1af65b7821423d03f903c893420960751ef815f0a3e7b3af2",
+    "data/benchmarks/solar_b8_singlebin_2601_19883/pandax_paired_total.txt": "e17dadfd9f274ae174a544e706a604211263f571dad268f0c9f88ed153d24568",
+    "data/benchmarks/solar_b8_singlebin_2601_19883/pandax_us2_total.txt": "c204b86caac9101049eb063665a20ed0a97c17ca6284ef4c4e658870cd0ce352",
+    "data/benchmarks/solar_b8_singlebin_2601_19883/xenonnt_combined.txt": "4627bd559ba937df8faaac144750403373408e088645da2e055eff98737d98fd",
+    "data/benchmarks/solar_b8_nsi_2601_19883/fitted_yields.json": "1e51516a37378eab754fd30eb4de9c0e987517d1acd97a59645b327fb7f365ae"
+  },
+  "producer_card_comparison": "same JSON fields and values as the current SNuDD card after renaming two producer path keys from extensions/solar_rho_snudd to extensions/snudd",
+  "source_locators": {
+    "detectors": "arXiv:2601.19883v2 pp.20-21 Eqs.84-90; full22 restored identities in FULL22_INPUTS.json",
+    "cutoff": "p.21 Eqs.91-92, p.22 Fig.3",
+    "vector_nsi": "p.22 Eqs.93-95, p.23 Fig.4"
+  }
+}

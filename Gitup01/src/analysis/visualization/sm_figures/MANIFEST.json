@@ -1,0 +1,63 @@
+{
+  "theme_version": "4.0",
+  "theme_sha256": "1c34d5e0590c90ba892092e7d008f8b08661ebb04822eec08c797713d49eccb5",
+  "generator_sha256": "936c728cc00dbb4745168537ccd6f09e761868f668f9d593f946104a14de8770",
+  "inputs": {
+    "conus_plus.csv": {
+      "source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/论文图NoteBook/8. SM_experiment_benchmarks/01_CONUS_Plus/spectrum.csv",
+      "sha256": "22fc6c18d42084faf2e915cbdbf7b543a7b4ec1a16f328f0a38df689c6b165c3"
+    },
+    "csi2017.csv": {
+      "source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/论文图NoteBook/8. SM_experiment_benchmarks/03_CsI2017/spectrum.csv",
+      "sha256": "9e8380b317d7b5b21d0f2e7fffdc860c1b5a8824d5b78f6082124aacbcca783c"
+    },
+    "ar2020.csv": {
+      "source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/论文图NoteBook/8. SM_experiment_benchmarks/04_Ar2020/spectrum.csv",
+      "sha256": "5cb833a97fefc9c850af170928e14fd5a1b312b8c21e64e52592d68ef1e479cc"
+    },
+    "csi2021_time_components.npz": {
+      "source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/outputs/csi2021_response_mainline_20261117/channel_audit.npz",
+      "sha256": "1c298b1d69e19927c39ab92399b65e6f7e6333bb880cdbbc06309710e8549d71"
+    },
+    "solar_singlebin.csv": {
+      "source": "C:/Users/Ultimator/Documents/Codex/2026-11-13/8b/outputs/section58_solar_b8/data/SM_event_predictions.csv",
+      "sha256": "e780bdde787c98eee58bfcedd3daa80c3e39581969a71c08f62bb6bf3db13e83"
+    },
+    "pandax_multibin.csv": {
+      "source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/论文图NoteBook/8. SM_experiment_benchmarks/06_SolarB8_multibin/p_bins.csv",
+      "sha256": "3d4be2538346af28da1eae6332ff7bf5f1353bed4e4181e85f53dcdc1e42755a"
+    },
+    "xenonnt_multibin.csv": {
+      "source": "F:/Work/2026-07-15 CEvNSpyEFT-Local/261103Gitup1-CONUS-6/Gitup01/论文图NoteBook/8. SM_experiment_benchmarks/06_SolarB8_multibin/x_bins.csv",
+      "sha256": "7fe25ceca324d9b90310dcca162b1f676266cdb49979fe9fa150970ceddc0400"
+    }
+  },
+  "csi2021_time": {
+    "scenario": "reference_window_+75ns",
+    "background_mode": "prior_posteff",
+    "signal_events": 351.50062973834633,
+    "prompt_numu_events": 50.431901915755844,
+    "BRN_events": 18.340058237963245,
+    "NIN_events": 5.565480669574777
+  },
+  "artifacts_sha256": {
+    "SM_CONUS_Plus.pdf": "d064076521599cf26383ebbd36ab179ce9e0234b617a8807c11e06d823fd362a",
+    "SM_CONUS_Plus.svg": "ac95252e59678123500464e4e8c81d0ded8aec7a17c4f6ff6ee5bf3c37658352",
+    "SM_CONUS_Plus.png": "6621fbca6ab6188ce06d350c2e3addc81b29e35fe332114d5e1636d809b8f3a9",
+    "SM_CsI2021_Time_Projections.pdf": "acfd2840c12b14b6a2de2f3e5dc96470bb75e58141f3339a73fbdd6f2b1cecf2",
+    "SM_CsI2021_Time_Projections.svg": "52b31ce1ac49e4d6cb8ed86edec24839b56d7af8a8267ccb793e97a814627c45",
+    "SM_CsI2021_Time_Projections.png": "cfe81ab1af802300ddd474728fdfba12787555c73c27f15ef42279c23e18d0f8",
+    "SM_Ar2020.pdf": "4f65c8a3451dafc1d20e5ccebbce91d9f9a36b0a26d37263f7300708d6dd2904",
+    "SM_Ar2020.svg": "66f6ddd5172f95c136266a95eb6164d1efcbb9dcaf60e9886a913932a1f19d3e",
+    "SM_Ar2020.png": "e54326e89f956c95acc3163d83010893c4dbc01bf92caa19cb1a9d6d7098c0af",
+    "SM_SolarB8_Singlebin.pdf": "c069b8b3161e03ca787ad6a4ad04faec37e596fee6883a7a3f789b04679bc3ab",
+    "SM_SolarB8_Singlebin.svg": "23de3a102df528ec9869632d28d3befe486b819d09f99d5fdeb6d81ba4debbf3",
+    "SM_SolarB8_Singlebin.png": "5ed921207dfa894e66e8d07596a6f1c3f665ae36516f77b4a80b5f0a356eafa0",
+    "SM_SolarB8_Multibin.pdf": "f3fd48d02f6480146341f000d33a1bb58d5553a225c83de97bc858a42f407f95",
+    "SM_SolarB8_Multibin.svg": "3852923ea3e0a76bafaf82177df1b980612ad2b2d4d98a1c995b78d7ce931aae",
+    "SM_SolarB8_Multibin.png": "cfca85a54098c31a3b800ce9a2d33dc500ee63635a5dcf1b0251411f9c3e2573",
+    "SM_CsI2017.pdf": "a43fc65aaa006217b600ef9de197bf8a73f26beb05f627adfa40b2ca8cc40d53",
+    "SM_CsI2017.svg": "afddd8239c3c25c0dde98ff388976050fce1123a20492403b856434b4a770bcd",
+    "SM_CsI2017.png": "e64eb1158e0256a6f2ff3320c756b179880b28835568548652fcbb016726eb0c"
+  }
+}

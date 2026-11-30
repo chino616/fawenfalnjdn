@@ -1,0 +1,19 @@
+# This selection predicts each dataset separately; it does not sum chi-square.
+datasets:
+  - id: CsI2021
+    enabled: true
+    backend: slow
+    numerics:
+      n_er: 5
+      n_enu: 12
+      n_pe_bin: 3
+  - id: Ar2020
+    enabled: true
+    backend: slow
+    numerics:
+      n_er: 5
+      n_enu: 12
+      n_pe_bin: 3
+  - id: CsI2017
+    enabled: false
+    backend: slow

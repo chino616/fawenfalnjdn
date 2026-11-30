@@ -1,0 +1,88 @@
+{
+  "theme_version": "4.0",
+  "palette_verified_in_svg": {
+    "CsI2021_Cross_Section": [
+      "#BB9432",
+      "#BB6293"
+    ],
+    "CsI2021_Theoretical_Events": [
+      "#BFB3DE",
+      "#82B7DC",
+      "#7FC5B4",
+      "#EDA996",
+      "#8E9CAA",
+      "#344B61"
+    ],
+    "CsI2021_Weak_Angle": [
+      "#2879B8",
+      "#8E9CAA"
+    ]
+  },
+  "export_files_verified": 9,
+  "pdf_renderings_checked": 3,
+  "new_local_document_links_checked": 22,
+  "count_and_stats_checks": [
+    "PE and time project the same +75 ns stack",
+    "Exact weak-angle scan arrays from the saved benchmark",
+    "68%, 90% and 95% intervals checked against the curve"
+  ],
+  "cross_section": {
+    "energy_MeV": 29.792140909877446,
+    "sin2thetaW": 0.23857,
+    "recoil_endpoints_keV": {
+      "Cs133": 14.321643127749546,
+      "I": 14.99791556935528
+    }
+  },
+  "time_events": {
+    "scenario": "reference_window_+75ns",
+    "background_mode": "prior_posteff",
+    "signal_events": 351.50062973834633,
+    "prompt_numu_events": 50.431901915755844,
+    "BRN_events": 18.340058237963245,
+    "NIN_events": 5.565480669574777
+  },
+  "cross_experiment_plotter_smoke_exports": 18,
+  "published_cross_experiment_artifact_hashes_verified": 18,
+  "supplement": {
+    "exports_verified": 6,
+    "prior_plot_artifacts_hash_verified": 10,
+    "pdf_renders_inspected": 2,
+    "graph_source_and_theme_hashes_verified": true,
+    "local_readme_links_verified": 26,
+    "physics_regression_tests_passed": 19,
+    "max_contour_delta_chi2_discrepancy": {
+      "paper_window": 5.551115123125783e-14
+    },
+    "max_abs_kernel_closure_GeV_minus2": 2.0679515313825692e-25,
+    "same_recoil_grid_as_cs133_cross_section": true,
+    "nsi_single_panel_revision": {
+      "axes": 1,
+      "physical_coupling_range": [
+        -1,
+        1
+      ],
+      "png_pixels": [
+        1015,
+        767
+      ],
+      "displayed_numerical_arrays_identical_to_previous_left_panel": true,
+      "global_fit_minimum_retained": 3.6745023412469116,
+      "verified_exports": 3,
+      "pdf_render_inspected": true
+    }
+  },
+  "statistics_combined": {
+    "theme_version": "4.0",
+    "axes": 2,
+    "nsi_physical_coupling_range": [-1, 1],
+    "scan_samples_and_contour_vertices_verified": true,
+    "png_pixels": [2125, 1003],
+    "png_dpi": 300,
+    "export_hashes_verified": 3,
+    "previous_artifact_hashes_verified": 17,
+    "local_readme_links_verified": 47,
+    "pdf_render_inspected": true,
+    "cli_rerun_verified": true
+  }
+}

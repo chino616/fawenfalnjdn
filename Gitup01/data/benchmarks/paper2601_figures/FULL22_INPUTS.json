@@ -1,0 +1,892 @@
+{
+  "schema": "cutoff_full22_explicit_inputs/1",
+  "ground_models": {
+    "CsI2021_9PE": {
+      "model_id": "cutoff_csi_readable_record_restoration",
+      "source": {
+        "contract_id": "source",
+        "model_id": "sns_legacy",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "slow_1d",
+          "fixed_state"
+        ],
+        "parameters": {
+          "baseline_m": 19.3,
+          "yield_per_pot": 0.0848,
+          "tabulation_nodes": 200,
+          "tabulation_MeV": [
+            0.001,
+            300.0
+          ],
+          "node_mask_MeV": [
+            0.001,
+            56.0
+          ],
+          "interpolation": true
+        },
+        "resources": {},
+        "dependencies": []
+      },
+      "run": {
+        "total_pot": 3.198e+23,
+        "run_id": "CsI2021"
+      },
+      "targets": {
+        "detector_mass_kg": 14.57,
+        "isotopes": [
+          {
+            "isotope_id": "Cs133",
+            "kinematic_mass_GeV": 123.88871579475999,
+            "nucleus_mass_kg": 2.208516958578e-25,
+            "number_of_nuclei": 3.3747150347508443e+25,
+            "mass_convention": "legacy_A_times_amu"
+          },
+          {
+            "isotope_id": "I127",
+            "kinematic_mass_GeV": 118.29975117244,
+            "nucleus_mass_kg": 2.108884614582e-25,
+            "number_of_nuclei": 3.374715034750844e+25,
+            "mass_convention": "legacy_A_times_amu"
+          }
+        ],
+        "composition": {}
+      },
+      "interaction": {
+        "contract_id": "interaction",
+        "model_id": "li2026_legacy",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "slow_elastic",
+          "operator_bilinear_v1"
+        ],
+        "parameters": {
+          "response_keys": {
+            "Cs133": "Cs133",
+            "I127": "I"
+          },
+          "c10_mass_mode": "quark_mass_resolved",
+          "particle_treatment": "legacy_shared_kernel",
+          "lecs": {
+            "g_A": 1.2754,
+            "Sigma_ud": 0.397,
+            "B0_m_u": 0.0062,
+            "B0_m_d": 0.0133,
+            "L1": 1.855,
+            "L2": -1.017,
+            "L3": 0.6377,
+            "L4": -0.22,
+            "L5": 0.00138,
+            "L6": -0.00049,
+            "L7": -0.0067599999999999995,
+            "L8": 0.00265,
+            "L9": 0.011519999999999999,
+            "L10": 0.024050000000000002,
+            "L11": -0.0177,
+            "L12": -0.013900000000000001,
+            "L13": -0.0504,
+            "L14": -0.306,
+            "sigma_u_p": 0.0185,
+            "sigma_d_p": 0.036000000000000004,
+            "sigma_u_n": 0.0167,
+            "sigma_d_n": 0.039700000000000006,
+            "g1": 1.0,
+            "g2": 1.0,
+            "g3": 1.0,
+            "g4": 1.0,
+            "g5": 1.0,
+            "g6": 1.0,
+            "g7": 1.0,
+            "g8": 1.0,
+            "g9": 1.0,
+            "m_u": 0.00216,
+            "m_d": 0.00467,
+            "m_pi": 0.13957039000000002,
+            "m_N": 0.938918755685
+          },
+          "basis": "np",
+          "mass_convention": "A_times_amu"
+        },
+        "resources": {
+          "nuclear_responses_sha256": "cef361cd91a1efa3fe2b509ba0dd478f8b8fc9c13511f6d8637aad6c9bcf3d74",
+          "path": "F:\\Work\\2026-07-15 CEvNSpyEFT-Local\\261103Gitup1-CONUS-6\\Gitup01\\data\\responses\\responses_all.json"
+        },
+        "dependencies": [
+          "incident_state",
+          "theory_point",
+          "nuclear_response"
+        ]
+      },
+      "observation": {
+        "contract_id": "observation",
+        "model_id": "csi2021_legacy_observation",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "sampled_density_1d",
+          "bin_probabilities_1d"
+        ],
+        "parameters": {
+          "response": {
+            "model_id": "legacy_csi_gamma",
+            "quenching": [
+              0.0554628,
+              4.30681,
+              -111.707,
+              840.384
+            ],
+            "gamma_a": 0.0749,
+            "gamma_b": 9.56
+          },
+          "efficiency": {
+            "model_id": "csi2021_logistic_legacy",
+            "parameters": {
+              "a": 1.32045,
+              "b": 0.285979,
+              "c": 10.8646,
+              "d": -0.3333
+            }
+          },
+          "selection_id": "legacy_component_acceptance",
+          "acceptance": {
+            "prompt_numu": 0.997,
+            "delayed_nue": 0.848,
+            "delayed_numubar": 0.848
+          },
+          "axis_name": "reconstructed PE spectrum",
+          "axis_unit": "PE"
+        },
+        "resources": {},
+        "dependencies": [
+          "response",
+          "efficiency",
+          "selection"
+        ]
+      },
+      "binning": [
+        {
+          "name": "reconstructed PE spectrum",
+          "unit": "PE",
+          "edges": [
+            0.001,
+            8.001,
+            12.001,
+            16.001,
+            20.001,
+            24.001,
+            32.001,
+            40.001,
+            48.001,
+            60.001
+          ],
+          "clock": null
+        }
+      ],
+      "dependency_graph": {
+        "fluence": [
+          "source",
+          "run"
+        ],
+        "recoil_yield": [
+          "fluence",
+          "interaction",
+          "theory_point",
+          "state_parameters",
+          "numerics"
+        ],
+        "counts": [
+          "recoil_yield",
+          "targets",
+          "observation",
+          "binning",
+          "numerics"
+        ],
+        "statistics": [
+          "counts",
+          "statistical_dataset"
+        ]
+      },
+      "capabilities": {
+        "slow_1d": true,
+        "fast": true,
+        "fast_conditions": "constant, independent of scanned parameters",
+        "fast_rejection_reasons": []
+      },
+      "model_fingerprint": "9c7d2776182c8570b04d1bf772a8218d057a75cd1e06e555015a02d6f7a6188d"
+    },
+    "Ar2020_average": {
+      "model_id": "cutoff_ar_readable_legacy_column1_control",
+      "source": {
+        "contract_id": "source",
+        "model_id": "sns_legacy",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "slow_1d",
+          "fixed_state"
+        ],
+        "parameters": {
+          "baseline_m": 27.5,
+          "yield_per_pot": 0.09,
+          "tabulation_nodes": 200,
+          "tabulation_MeV": [
+            0.001,
+            300.0
+          ],
+          "node_mask_MeV": [
+            0.001,
+            56.0
+          ],
+          "interpolation": true
+        },
+        "resources": {},
+        "dependencies": []
+      },
+      "run": {
+        "total_pot": 1.38e+23,
+        "run_id": "Ar2020"
+      },
+      "targets": {
+        "detector_mass_kg": 24.0,
+        "isotopes": [
+          {
+            "isotope_id": "Ar40",
+            "kinematic_mass_GeV": 37.2597641488,
+            "nucleus_mass_kg": 6.6421562664e-26,
+            "number_of_nuclei": 3.613284457248674e+26,
+            "mass_convention": "explicit"
+          }
+        ],
+        "composition": {}
+      },
+      "interaction": {
+        "contract_id": "interaction",
+        "model_id": "li2026_legacy",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "slow_elastic",
+          "operator_bilinear_v1"
+        ],
+        "parameters": {
+          "response_keys": {
+            "Ar40": "Ar40"
+          },
+          "c10_mass_mode": "quark_mass_resolved",
+          "particle_treatment": "legacy_shared_kernel",
+          "lecs": {
+            "g_A": 1.2754,
+            "Sigma_ud": 0.397,
+            "B0_m_u": 0.0062,
+            "B0_m_d": 0.0133,
+            "L1": 1.855,
+            "L2": -1.017,
+            "L3": 0.6377,
+            "L4": -0.22,
+            "L5": 0.00138,
+            "L6": -0.00049,
+            "L7": -0.0067599999999999995,
+            "L8": 0.00265,
+            "L9": 0.011519999999999999,
+            "L10": 0.024050000000000002,
+            "L11": -0.0177,
+            "L12": -0.013900000000000001,
+            "L13": -0.0504,
+            "L14": -0.306,
+            "sigma_u_p": 0.0185,
+            "sigma_d_p": 0.036000000000000004,
+            "sigma_u_n": 0.0167,
+            "sigma_d_n": 0.039700000000000006,
+            "g1": 1.0,
+            "g2": 1.0,
+            "g3": 1.0,
+            "g4": 1.0,
+            "g5": 1.0,
+            "g6": 1.0,
+            "g7": 1.0,
+            "g8": 1.0,
+            "g9": 1.0,
+            "m_u": 0.00216,
+            "m_d": 0.00467,
+            "m_pi": 0.13957039000000002,
+            "m_N": 0.938918755685
+          },
+          "basis": "np",
+          "mass_convention": "A_times_amu"
+        },
+        "resources": {
+          "nuclear_responses_sha256": "cef361cd91a1efa3fe2b509ba0dd478f8b8fc9c13511f6d8637aad6c9bcf3d74",
+          "path": "F:\\Work\\2026-07-15 CEvNSpyEFT-Local\\261103Gitup1-CONUS-6\\Gitup01\\data\\responses\\responses_all.json"
+        },
+        "dependencies": [
+          "incident_state",
+          "theory_point",
+          "nuclear_response"
+        ]
+      },
+      "observation": {
+        "contract_id": "observation",
+        "model_id": "sigma_observed_Gaussian_legacy",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [],
+        "parameters": {
+          "mean_linear": 0.246,
+          "mean_quadratic": 0.00078,
+          "sigma_coefficient": 0.58,
+          "efficiency": {
+            "model_id": "legacy_efficiency_curve_v1",
+            "coordinates": [
+              0.25,
+              0.75,
+              1.25,
+              1.75,
+              2.25,
+              2.75,
+              3.25,
+              3.75,
+              4.25,
+              4.75,
+              5.25,
+              5.75,
+              6.25,
+              6.75,
+              7.25,
+              7.75,
+              8.25,
+              8.75,
+              9.25,
+              9.75,
+              10.25,
+              10.75,
+              11.25,
+              11.75,
+              12.25,
+              12.75,
+              13.25,
+              13.75,
+              14.25,
+              14.75,
+              15.25,
+              15.75,
+              16.25,
+              16.75,
+              17.25,
+              17.75,
+              18.25,
+              18.75,
+              19.25,
+              19.75,
+              20.25,
+              20.75,
+              21.25,
+              21.75,
+              22.25,
+              22.75,
+              23.25,
+              23.75,
+              24.25,
+              24.75,
+              25.25,
+              25.75,
+              26.25,
+              26.75,
+              27.25,
+              27.75,
+              28.25,
+              28.75,
+              29.25,
+              29.75,
+              30.25,
+              30.75,
+              31.25,
+              31.75,
+              32.25,
+              32.75,
+              33.25,
+              33.75,
+              34.25,
+              34.75,
+              35.25,
+              35.75,
+              36.25,
+              36.75,
+              37.25,
+              37.75,
+              38.25,
+              38.75,
+              39.25,
+              39.75
+            ],
+            "values": [
+              0.0,
+              9.22736e-06,
+              0.031002,
+              0.167881,
+              0.29056,
+              0.381377,
+              0.450267,
+              0.499538,
+              0.546205,
+              0.592432,
+              0.640023,
+              0.69097,
+              0.735507,
+              0.774984,
+              0.807046,
+              0.833099,
+              0.854836,
+              0.86797,
+              0.886596,
+              0.897765,
+              0.904381,
+              0.917589,
+              0.922374,
+              0.931946,
+              0.933409,
+              0.935383,
+              0.939727,
+              0.942343,
+              0.945725,
+              0.943256,
+              0.946411,
+              0.946268,
+              0.948775,
+              0.949509,
+              0.947023,
+              0.953594,
+              0.950651,
+              0.950507,
+              0.951369,
+              0.952121,
+              0.952105,
+              0.951542,
+              0.958516,
+              0.951518,
+              0.953387,
+              0.959864,
+              0.954785,
+              0.952641,
+              0.959152,
+              0.951771,
+              0.95512,
+              0.958299,
+              0.955266,
+              0.958184,
+              0.954054,
+              0.953214,
+              0.954555,
+              0.956189,
+              0.957524,
+              0.95672,
+              0.954295,
+              0.956221,
+              0.958496,
+              0.955632,
+              0.955326,
+              0.958421,
+              0.956311,
+              0.955896,
+              0.960714,
+              0.959843,
+              0.963477,
+              0.957844,
+              0.959852,
+              0.957749,
+              0.961089,
+              0.962893,
+              0.958972,
+              0.957391,
+              0.960114,
+              0.96345
+            ],
+            "low": 0.0,
+            "threshold": null,
+            "right": "last_value"
+          }
+        },
+        "resources": {},
+        "dependencies": []
+      },
+      "binning": [
+        {
+          "name": "reconstructed PE spectrum",
+          "unit": "PE",
+          "edges": [
+            0.001,
+            10.001,
+            20.001,
+            30.001,
+            40.001,
+            50.001,
+            60.001,
+            70.001,
+            80.001,
+            90.001,
+            100.001,
+            110.001,
+            120.001
+          ],
+          "clock": null
+        }
+      ],
+      "dependency_graph": {
+        "fluence": [
+          "source",
+          "run"
+        ],
+        "recoil_yield": [
+          "fluence",
+          "interaction",
+          "theory_point",
+          "state_parameters",
+          "numerics"
+        ],
+        "counts": [
+          "recoil_yield",
+          "targets",
+          "observation",
+          "binning",
+          "numerics"
+        ],
+        "statistics": [
+          "counts",
+          "statistical_dataset"
+        ]
+      },
+      "capabilities": {
+        "slow_1d": true,
+        "fast": false,
+        "fast_conditions": "constant, independent of scanned parameters",
+        "fast_rejection_reasons": [
+          "observation does not implement sampled_density_1d"
+        ]
+      },
+      "model_fingerprint": "c7cebeb3e93dc2911f379c40c862b65a872a8b3f210c25337844bc8733aba6e6"
+    },
+    "CONUS_plus": {
+      "model_id": "conusplus_vector_nsi_response_candidate_v1",
+      "source": {
+        "contract_id": "source",
+        "model_id": "conusplus_tabulated_detector_flux_candidate_v1",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "slow_1d"
+        ],
+        "parameters": {
+          "flux_cm2_s": 15000000000000.0,
+          "source_locator": "onboarding v3 PROVENANCE_MAP.json, reactor_flux_default.csv"
+        },
+        "resources": {
+          "flux_sha256": "4fd6a38323d72df354a986c89d800014ca84f629cd2996e9a3255889f6204686"
+        },
+        "dependencies": []
+      },
+      "run": {
+        "seconds": 10281600.0,
+        "run_id": "conusplus_kkl_run1_effective_1kg"
+      },
+      "targets": {
+        "detector_mass_kg": 1.0,
+        "isotopes": [
+          {
+            "isotope_id": "Ge70",
+            "kinematic_mass_GeV": 65.2045872604,
+            "nucleus_mass_kg": 1.1611194691425548e-25,
+            "number_of_nuclei": 1.7056259645553747e+24,
+            "mass_convention": "kinematics_A_times_amu_inventory_NIST_atomic_mass"
+          },
+          {
+            "isotope_id": "Ge72",
+            "kinematic_mass_GeV": 67.06757546784,
+            "nucleus_mass_kg": 1.1942941682689966e-25,
+            "number_of_nuclei": 2.2761027091417132e+24,
+            "mass_convention": "kinematics_A_times_amu_inventory_NIST_atomic_mass"
+          },
+          {
+            "isotope_id": "Ge73",
+            "kinematic_mass_GeV": 67.99906957156,
+            "nucleus_mass_kg": 1.2109225263722207e-25,
+            "number_of_nuclei": 6.426155189744363e+23,
+            "mass_convention": "kinematics_A_times_amu_inventory_NIST_atomic_mass"
+          },
+          {
+            "isotope_id": "Ge74",
+            "kinematic_mass_GeV": 68.93056367528,
+            "nucleus_mass_kg": 1.2274900369272075e-25,
+            "number_of_nuclei": 3.0265117990408933e+24,
+            "mass_convention": "kinematics_A_times_amu_inventory_NIST_atomic_mass"
+          },
+          {
+            "isotope_id": "Ge76",
+            "kinematic_mass_GeV": 70.79355188272,
+            "nucleus_mass_kg": 1.2607045539373237e-25,
+            "number_of_nuclei": 6.409571563448248e+23,
+            "mass_convention": "kinematics_A_times_amu_inventory_NIST_atomic_mass"
+          }
+        ],
+        "composition": {
+          "number_fractions": {
+            "Ge70": 0.2057,
+            "Ge72": 0.2745,
+            "Ge73": 0.0775,
+            "Ge74": 0.365,
+            "Ge76": 0.0773
+          },
+          "atomic_masses_u": {
+            "Ge70": 69.92424875,
+            "Ge72": 71.922075826,
+            "Ge73": 72.923458956,
+            "Ge74": 73.921177761,
+            "Ge76": 75.921402726
+          },
+          "mass_accounting": "atomic mass for nuclei per kg, A*amu for kinematics"
+        }
+      },
+      "interaction": {
+        "contract_id": "interaction",
+        "model_id": "li2026_legacy",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "slow_elastic",
+          "operator_bilinear_v1"
+        ],
+        "parameters": {
+          "response_keys": {
+            "Ge70": "Ge70",
+            "Ge72": "Ge72",
+            "Ge73": "Ge73",
+            "Ge74": "Ge74",
+            "Ge76": "Ge76"
+          },
+          "c10_mass_mode": "quark_mass_resolved",
+          "particle_treatment": "legacy_shared_kernel",
+          "lecs": {
+            "g_A": 1.2754,
+            "Sigma_ud": 0.397,
+            "B0_m_u": 0.0062,
+            "B0_m_d": 0.0133,
+            "L1": 1.855,
+            "L2": -1.017,
+            "L3": 0.6377,
+            "L4": -0.22,
+            "L5": 0.00138,
+            "L6": -0.00049,
+            "L7": -0.0067599999999999995,
+            "L8": 0.00265,
+            "L9": 0.011519999999999999,
+            "L10": 0.024050000000000002,
+            "L11": -0.0177,
+            "L12": -0.013900000000000001,
+            "L13": -0.0504,
+            "L14": -0.306,
+            "sigma_u_p": 0.0185,
+            "sigma_d_p": 0.036000000000000004,
+            "sigma_u_n": 0.0167,
+            "sigma_d_n": 0.039700000000000006,
+            "g1": 1.0,
+            "g2": 1.0,
+            "g3": 1.0,
+            "g4": 1.0,
+            "g5": 1.0,
+            "g6": 1.0,
+            "g7": 1.0,
+            "g8": 1.0,
+            "g9": 1.0,
+            "m_u": 0.00216,
+            "m_d": 0.00467,
+            "m_pi": 0.13957039000000002,
+            "m_N": 0.938918755685
+          },
+          "basis": "np",
+          "mass_convention": "A_times_amu"
+        },
+        "resources": {
+          "nuclear_responses_sha256": "cef361cd91a1efa3fe2b509ba0dd478f8b8fc9c13511f6d8637aad6c9bcf3d74",
+          "path": "F:\\Work\\2026-07-15 CEvNSpyEFT-Local\\261103Gitup1-CONUS-6\\Gitup01\\data\\responses\\responses_all.json"
+        },
+        "dependencies": [
+          "incident_state",
+          "theory_point",
+          "nuclear_response"
+        ]
+      },
+      "observation": {
+        "contract_id": "observation",
+        "model_id": "conusplus_lindhard_gaussian_candidate_v1",
+        "model_revision": "1",
+        "contract_version": "1",
+        "capabilities": [
+          "bin_probabilities_1d"
+        ],
+        "parameters": {
+          "k": 0.162,
+          "Z": 32,
+          "sigma0_eVee": 20.38,
+          "Fano": 0.1096,
+          "eta_eVee": 2.96,
+          "normalization": "full real Gaussian, ROI losses retained",
+          "efficiency": "one in reconstructed analysis bins",
+          "source_locator": "2501.17843v3 PDF p.9, Eqs.(29)-(31)"
+        },
+        "resources": {},
+        "dependencies": [
+          "recoil_keV",
+          "observed_bin_edges"
+        ]
+      },
+      "binning": [
+        {
+          "name": "ionization_energy",
+          "unit": "eVee",
+          "edges": [
+            160.0,
+            170.0,
+            180.0,
+            190.0,
+            200.0,
+            210.0,
+            220.0,
+            230.0,
+            240.0,
+            250.0,
+            260.0,
+            270.0,
+            280.0,
+            290.0,
+            300.0,
+            310.0,
+            320.0,
+            330.0,
+            340.0,
+            350.0
+          ],
+          "clock": null
+        }
+      ],
+      "dependency_graph": {
+        "fluence": [
+          "source",
+          "run"
+        ],
+        "recoil_yield": [
+          "fluence",
+          "interaction",
+          "theory_point",
+          "state_parameters",
+          "numerics"
+        ],
+        "counts": [
+          "recoil_yield",
+          "targets",
+          "observation",
+          "binning",
+          "numerics"
+        ],
+        "statistics": [
+          "counts",
+          "statistical_dataset"
+        ]
+      },
+      "capabilities": {
+        "slow_1d": true,
+        "fast": false,
+        "fast_conditions": "constant, independent of scanned parameters",
+        "fast_rejection_reasons": [
+          "observation does not implement sampled_density_1d"
+        ]
+      },
+      "model_fingerprint": "fe860c68e3e5a2d5858922cf4ff69b0a55aca242b390cb36fc419544567891a9"
+    }
+  },
+  "direct_source_files": [
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/analysis.input.json",
+      "bytes": 30620,
+      "sha256": "50c510dbe07d4f41b5c38ce897d1610efcfcc389e107d621009fc57334a0d316"
+    },
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/b8_source.txt",
+      "bytes": 13258,
+      "sha256": "f4d7a67d7e4ee14149700fc4d668774f9c14a527fb4f95963cf14536b3c9acef"
+    },
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/fitted_yields.json",
+      "bytes": 1214,
+      "sha256": "b58591c2698fd2095ccf7b2d80c39c7fc0d6c380c4c57329f07552186c3bfa58"
+    },
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/pandax_paired_total.txt",
+      "bytes": 2099,
+      "sha256": "e17dadfd9f274ae174a544e706a604211263f571dad268f0c9f88ed153d24568"
+    },
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/pandax_us2_total.txt",
+      "bytes": 3812,
+      "sha256": "c204b86caac9101049eb063665a20ed0a97c17ca6284ef4c4e658870cd0ce352"
+    },
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/xenonnt_combined.txt",
+      "bytes": 1806,
+      "sha256": "4627bd559ba937df8faaac144750403373408e088645da2e055eff98737d98fd"
+    },
+    {
+      "path": "data/benchmarks/solar_b8_singlebin_2601_19883/xe_isotopes.txt",
+      "bytes": 444,
+      "sha256": "2f38c2047b165fa1af65b7821423d03f903c893420960751ef815f0a3e7b3af2"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/fission_fractions.csv",
+      "bytes": 315,
+      "sha256": "5781f04a6b0ef1a4ef7f3de7aeb693f5a3c87825ab853092cef135f7d02a321a"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/input_choices.json",
+      "bytes": 2699,
+      "sha256": "475d1c0dd96680c2139813997437b7c593ec2b543b382b3e13c5cf29317ed7db"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/kopeikin_low_energy_transcribed.csv",
+      "bytes": 2186,
+      "sha256": "5594737d150727bf40d1512cc6b8bbc50217f6282b3e4ba5a8abd9651569b856"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/mueller_coefficients.csv",
+      "bytes": 445,
+      "sha256": "6e9d43f06fc0a99c04a8b15e5b60187c6c9b1e4c8f0172875352f23c09e8dfd4"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/natural_ge_inventory.csv",
+      "bytes": 720,
+      "sha256": "964a9f24692f63e969ad81f7338f6773f0750e98ada1695680b3fc92021815dd"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/numerical_checks.json",
+      "bytes": 5754,
+      "sha256": "13ad0b627e82ecf86b81eb15bc48aaf2a46d75dfdf54e9f34f477aa2d493d12d"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/PROVENANCE_MAP.json",
+      "bytes": 10149,
+      "sha256": "091c7442feb7ca214ffb00064227e167b63f8317cf0a52fb152048816817c099"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/reactor_flux_default.csv",
+      "bytes": 1032419,
+      "sha256": "4fd6a38323d72df354a986c89d800014ca84f629cd2996e9a3255889f6204686"
+    },
+    {
+      "path": "data/experiments/CONUS_Plus/conusplus_kkl_run1/reactor_flux_reference_linear_extrapolation.csv",
+      "bytes": 1032433,
+      "sha256": "4e14badc7b58fc0e42859a126345d51bba60d20b1a4678c652a58f0b09d78fc3"
+    }
+  ],
+  "Ar_efficiency_choice": "numerical col1,col3 as preserved in current package; coordinates not reinterpreted; identity accepted only after adopted dim6 projection check",
+  "CsI_source": "SNS raw200-node arrays regenerated from explicit values and matched saved raw-byte hashes; target and detector parameters from readable adopted record",
+  "native_package_access": "still PermissionError; restored models are analysis-only",
+  "external_author_equivalence": "UNRESOLVED; direct adopted sources are selected mainline resources"
+}

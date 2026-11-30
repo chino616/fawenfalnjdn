@@ -1,0 +1,173 @@
+{
+  "contract_version": 4,
+  "dataset_id": null,
+  "scientific_claim": null,
+  "sections": {
+    "identity_and_goal": {
+      "decision_status": "DRAFT",
+      "fields": {},
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "dataset": {
+      "decision_status": "DRAFT",
+      "fields": {},
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "target_and_exposure": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "target_inventory_model_id": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "source": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "source_model_ids": {
+          "value": [],
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "theory_response": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "interaction_module": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        },
+        "nuclear_structure_module": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "kinematics_cross_section": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "kinematics_module": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        },
+        "cross_section_module": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "detector_response": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "detector_model_ids": {
+          "value": [],
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "slow_counts": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "observable_definition": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        },
+        "binning_definition": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "fast_counts": {
+      "decision_status": "DRAFT",
+      "fields": {},
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "statistics": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "statistics_model_id": {
+          "value": null,
+          "unit": null,
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": []
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    },
+    "validation_claim": {
+      "decision_status": "DRAFT",
+      "fields": {
+        "physics_report": {
+          "value": {
+            "models": {}
+          },
+          "unit": "1",
+          "evidence_claims": [],
+          "provenance_status": "MISSING",
+          "decision_status": "DRAFT",
+          "blocking_scope": [
+            "human_physics_report_review"
+          ]
+        }
+      },
+      "decision_refs": [],
+      "evidence_refs": []
+    }
+  }
+}
